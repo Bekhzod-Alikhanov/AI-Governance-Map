@@ -1,3 +1,4 @@
+import { RELEASE_METADATA } from "../data/releaseMetadata";
 import { COUNTRIES, COUNTRY_BY_ISO3 } from "../data/countries";
 import { DATASET_RELEASES } from "../data/datasetReleases";
 import { INTERNATIONAL_INSTRUMENTS, INSTRUMENT_BY_ID } from "../data/internationalInstruments";
@@ -77,8 +78,10 @@ export function validateData(): ValidationReport {
       warnings.push(`${label} has non-ISO date: ${value}`);
       return;
     }
-    if (!allowFuture && value > DATA_SNAPSHOT_DATE) {
-      warnings.push(`${label} is after snapshot date ${DATA_SNAPSHOT_DATE}: ${value}`);
+    // A correction release may carry dates between the snapshot and its own
+    // publication date; nothing may be dated after publication.
+    if (!allowFuture && value > RELEASE_METADATA.releaseDate) {
+      warnings.push(`${label} is after release date ${RELEASE_METADATA.releaseDate}: ${value}`);
     }
   }
 

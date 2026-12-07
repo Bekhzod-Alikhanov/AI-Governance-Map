@@ -11,7 +11,7 @@
         "coe-ai-convention::generated::signed",
         "coe-ai-convention::generated::ratified"
       ],
-      "currentAppClaim": "CETS No. 225 has 20 signatures not followed by ratification and one ratification/accession by the EU; Albania signed on 15 June 2026, and the treaty is not yet in force because five ratifications including at least three Council of Europe member states are required.",
+      "currentAppClaim": "CETS No. 225 has 19 signatures not followed by ratification and two ratifications/accessions (the EU, and Bosnia and Herzegovina on 28 October 2026), and the treaty is not yet in force because five ratifications including at least three Council of Europe member states are required.",
       "requiredPatterns": [
         {
           "label": "Treaty 225 identity",
@@ -22,13 +22,13 @@
         {
           "label": "ratifications/accessions",
           "pattern": "Total number of ratifications/accessions\\s*\\|\\s*(\\d+)",
-          "expected": "1",
+          "expected": "2",
           "recommendedAction": "Review ratified participation rows and the convention in-force caveat."
         },
         {
           "label": "signatures not followed by ratifications",
           "pattern": "Total number of signatures not followed by ratifications\\s*\\|\\s*(\\d+)",
-          "expected": "20",
+          "expected": "19",
           "recommendedAction": "Review signed participation rows for CETS No. 225."
         }
       ],
@@ -41,17 +41,14 @@
       ],
       "manualVerification": {
         "status": "unchanged",
-        "reviewedAt": "2026-08-17",
-        "validUntil": "2026-11-15",
-        "reviewer": "Codex manual source check",
-        "observedStatus": "Manual review of the official Council of Europe Treaty Office confirms the current app claim: Treaty 225 has 20 signatures not followed by ratification, 1 ratification/accession, Albania signed on 15 June 2026, the EU ratified on 15 May 2026, and the treaty is not yet in force.",
+        "reviewedAt": "2026-12-06",
+        "validUntil": "2027-03-06",
+        "reviewer": "Claude manual source check",
+        "observedStatus": "The Treaty Office table, status as of 06/12/2026, shows 19 signatures not followed by ratification, 2 ratifications/accessions, and no entry into force. The app claim was updated to match.",
         "evidence": [
-          "Council of Europe Treaty Office CETS No. 225 status reviewed 17 August 2026 reports 20 signatures not followed by ratifications, 1 ratification/accession, and entry into force requiring 5 ratifications including at least 3 Council of Europe member states.",
-          "Council of Europe AI news page states that the European Union ratified CETS No. 225 on 15 May 2026.",
-          "Council of Europe Treaty Office records Albania's signature on 15 June 2026.",
-          "The app's signed participation rows include the European Union, but the derived signature-only count removes the EU because the separate ratified row records its 15 May 2026 ratification."
+          "Treaty Office chart of signatures and ratifications for CETS No. 225 read on 6 December 2026: EU ratified 15 May 2026; Bosnia and Herzegovina ratified 28 October 2026."
         ],
-        "recommendedAction": "No repo action needed until 2026-11-15 unless the Treaty Office page shows a newer signature, ratification, or entry-into-force status."
+        "recommendedAction": "No repo action needed until 2027-03-06 unless the official page shows a newer status."
       }
     },
     {
@@ -80,16 +77,15 @@
       ],
       "manualVerification": {
         "status": "unchanged",
-        "reviewedAt": "2026-08-17",
-        "validUntil": "2026-11-15",
-        "reviewer": "Codex manual source check",
-        "observedStatus": "Manual review of official European Commission pages confirms that the AI Omnibus entered into force on 27 July 2026 and that most AI Act provisions applied from 2 August 2026, with changed deadlines for high-risk AI systems.",
+        "reviewedAt": "2026-12-06",
+        "validUntil": "2027-03-06",
+        "reviewer": "Claude manual source check",
+        "observedStatus": "The European Commission page confirms the AI Omnibus entered into force on 27 July 2026 with changed high-risk deadlines; the AI Act Service Desk timeline shows broad application on 2 August 2026.",
         "evidence": [
-          "European Commission AI Omnibus announcement states that the Omnibus entered into force on 27 July 2026.",
-          "European Commission Navigating the AI Act FAQ identifies 2 August 2026 as the broad application milestone.",
-          "The Commission sources distinguish broad application from the high-risk-system deadlines changed by the AI Omnibus."
+          "Commission news page 'AI Omnibus enters into force' read on 6 December 2026: Annex III from 2 December 2027, Annex I from 2 August 2028.",
+          "AI Act Service Desk timeline read on 6 December 2026. It also lists milestones on 2 December 2026 and 2 August 2027 that the dataset does not yet track."
         ],
-        "recommendedAction": "No repo action needed until 2026-11-15 unless the Commission publishes a newer AI Act or AI Omnibus application timeline."
+        "recommendedAction": "No repo action needed until 2027-03-06 unless the official page shows a newer status."
       }
     },
     {

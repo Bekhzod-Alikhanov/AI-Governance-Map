@@ -3169,6 +3169,12 @@
   },
   {
     "kind": "rule",
+    "id": "uz-ai-amendments-2026",
+    "name": "Law No. ZRU-1115 on relations arising from the use of artificial intelligence",
+    "url": "https://global-ai-governance-map.vercel.app/rule/uz-ai-amendments-2026"
+  },
+  {
+    "kind": "rule",
     "id": "vn-ai-law-2025",
     "name": "Law on Artificial Intelligence (Vietnam)",
     "url": "https://global-ai-governance-map.vercel.app/rule/vn-ai-law-2025"

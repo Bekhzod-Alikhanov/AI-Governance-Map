@@ -137,7 +137,7 @@ describe("structured Workbench answers", () => {
   it("renders readable middle-dot separators in compact comparison counts", () => {
     expect(
       buildWorkbenchAnswer("coe-signed-ratified").countLabel,
-    ).toBe("1 ratified · 20 signature-only");
+    ).toBe("2 ratified · 19 signature-only");
     expect(
       buildWorkbenchAnswer("eu-act-vs-national-law").countLabel,
     ).toMatch(/^\d+ EU regulations · \d+ national implementation rows$/);
@@ -226,7 +226,7 @@ describe("structured Workbench answers", () => {
   it("separates CoE ratification from signature-only parties without duplicating the EU", () => {
     const answer = buildWorkbenchAnswer("coe-signed-ratified");
 
-    expect(answer.sentence).toContain("1 ratification and 20 signature-only rows");
+    expect(answer.sentence).toContain("2 ratifications and 19 signature-only rows");
     expect(answer.caveat).toMatch(/signature is not ratification/i);
     expect(answer.caveat).toMatch(/not yet in force/i);
     expect(answer.namedEntities.filter((entity) => entity === "European Union")).toHaveLength(1);

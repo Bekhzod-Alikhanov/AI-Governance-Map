@@ -51,9 +51,9 @@ test.describe("governance map smoke flows", () => {
     await expect(page.getByRole("button", { name: "Download filtered JSON" })).toBeVisible();
     await expect(page.getByRole("button", { name: "Download citation" })).toBeVisible();
     await expect(page.getByRole("button", { name: "Methodology" })).toBeVisible();
-    await expect(page.getByText("Released 2026-08-17", { exact: true })).toBeVisible();
+    await expect(page.getByText("Released 2026-12-06", { exact: true })).toBeVisible();
     await expect(page.getByText("Coverage through 2026-08-17", { exact: true })).toBeVisible();
-    await expect(page.getByText("2,188 records awaiting second-person review", { exact: true })).toBeVisible();
+    await expect(page.getByText("2,190 records awaiting second-person review", { exact: true })).toBeVisible();
     await expect(page.getByRole("link", { name: "What changed" })).toHaveAttribute("href", "/data/changelog.json");
     await expect(page.getByRole("link", { name: "Verify release checksums" })).toHaveAttribute(
       "href",

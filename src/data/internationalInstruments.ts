@@ -195,6 +195,7 @@ export const INTERNATIONAL_INSTRUMENTS: InternationalInstrument[] = [
     archivedAt: "2026-07-25",
     ...OFFICIAL_LIKELY,
     powerScore: 4,
+    lastVerified: "2026-12-06",
   },
   {
     id: "hiroshima-guiding-principles",
@@ -285,15 +286,15 @@ export const INTERNATIONAL_INSTRUMENTS: InternationalInstrument[] = [
     aiSpecific: true,
     frontierAIRelevant: true,
     summary:
-      "First international legally binding treaty on AI. Requires that the AI lifecycle be compatible with human rights, democracy and the rule of law; mandates risk and impact assessments, remedies, transparency, and a follow-up mechanism. Adopted 17 May 2024; opened for signature 5 September 2024. Treaty Office status reviewed on 2026-08-17: not yet in force, with 20 signatures not followed by ratification and 1 ratification/accession.",
+      "First international legally binding treaty on AI. Requires that the AI lifecycle be compatible with human rights, democracy and the rule of law; mandates risk and impact assessments, remedies, transparency, and a follow-up mechanism. Adopted 17 May 2024; opened for signature 5 September 2024. Treaty Office status reviewed on 2026-12-06: not yet in force, with 19 signatures not followed by ratification and 2 ratifications/accessions.",
     sourceName: "Council of Europe — Framework Convention / Treaty Office",
     sourceUrl:
       "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
     ...OFFICIAL_VERIFIED,
-    lastVerified: "2026-08-17",
-    verificationNotes:
-      "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force. Entry into force requires five ratifications, including at least three Council of Europe member states.",
     powerScore: 5,
+    lastVerified: "2026-12-06",
+    verificationNotes:
+      "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force. Entry into force requires five ratifications, including at least three Council of Europe member states.",
   },
   {
     id: "cen-cenelec-ai-act-standards",
@@ -313,12 +314,12 @@ export const INTERNATIONAL_INSTRUMENTS: InternationalInstrument[] = [
     sourceKind: "official",
     verificationStatus: "likely_correct",
     confidence: "medium",
-    lastVerified: "2026-05-21",
     verificationNotes:
       "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
     notes:
       "Standardization infrastructure, not a standalone binding law. Harmonized standards may support legal presumption of conformity once published in the Official Journal of the EU.",
     powerScore: 4,
+    lastVerified: "2026-12-06",
   },
   {
     id: "council-eu-ai-conclusions-2024",

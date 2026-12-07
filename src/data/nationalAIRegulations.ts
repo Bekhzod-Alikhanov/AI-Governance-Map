@@ -195,10 +195,11 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     type: "law",
     bindingStatus: "binding",
     aiSpecific: true,
-    status: "Adopted; grace period for implementation",
+    status: "In force; grace period of at least one year",
     dateAdopted: "2024-12-26",
     dateInForce: "2026-01-22",
-    regulatorOrBody: "Ministry of Science and ICT (MSIT); National AI Committee; AI Safety Institute",
+    regulatorOrBody:
+      "Ministry of Science and ICT (MSIT); Presidential Council on National AI Strategy; AI Safety Institute",
     summary:
       "First Korean horizontal AI statute. Covers high-impact AI, transparency duties, domestic representative requirements, and an institutional safety ecosystem. Phased implementation with a grace period.",
     frontierAIRelevant: true,
@@ -206,8 +207,9 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     sourceUrl:
       "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1214&sCode=eng",
     ...OFFICIAL_VERIFIED,
+    lastVerified: "2026-12-06",
     verificationNotes:
-      "Official MSIT source confirms the Act passed the National Assembly on 2024-12-26 and is scheduled to take effect on 2026-01-22.",
+      "Official MSIT release confirms the Act was passed by the National Assembly in December 2024 and came into force with its Enforcement Decree on 2026-01-22, with a grace period of at least one year.",
   },
 
   // United Kingdom
@@ -394,6 +396,7 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     sourceName: "METI — AI Guidelines for Business",
     sourceUrl: "https://www.meti.go.jp/english/press/2024/0419_002.html",
     ...OFFICIAL_LIKELY,
+    lastVerified: "2026-12-06",
   },
   {
     id: "jp-aisi",
@@ -470,15 +473,20 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     type: "standard",
     bindingStatus: "voluntary",
     aiSpecific: true,
-    status: "Published",
+    status: "Superseded; no longer in use",
     dateAdopted: "2024-09-05",
     regulatorOrBody: "Department of Industry, Science and Resources",
     summary:
-      "Ten voluntary guardrails aligned with international AI standards, focused on accountability, risk management, data governance, testing, transparency, and human oversight.",
+      "Ten voluntary guardrails on accountability, risk management, data governance, testing, transparency, and human oversight. No longer in use: the National AI Centre's Essential AI Practices replaced the standard as the Australian Government's guidance for responsible AI use.",
     frontierAIRelevant: true,
     sourceName: "Department of Industry, Science and Resources — Voluntary AI Safety Standard",
     sourceUrl: "https://www.industry.gov.au/publications/voluntary-ai-safety-standard",
     ...OFFICIAL_LIKELY,
+    verificationStatus: "verified",
+    confidence: "high",
+    lastVerified: "2026-12-06",
+    verificationNotes:
+      "The official department page states that this standard is no longer in use and names its replacement.",
   },
   {
     id: "au-proposed-mandatory-guardrails",
@@ -488,16 +496,21 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     type: "proposed_law",
     bindingStatus: "proposed",
     aiSpecific: true,
-    status: "Proposed",
+    status: "Historical proposal; government will not proceed at this time",
     dateAdopted: "2024-09-05",
     regulatorOrBody: "Department of Industry, Science and Resources",
     summary:
-      "Government proposal for mandatory guardrails on the development and deployment of AI in high-risk settings, building on the voluntary AI Safety Standard.",
+      "2024 proposal for mandatory guardrails on AI in high-risk settings. The Australian Government has said it will not proceed with the proposal at this time; the consultation informed the National AI Plan.",
     frontierAIRelevant: true,
     sourceName: "Department of Industry, Science and Resources — Proposed mandatory guardrails",
     sourceUrl:
-      "https://www.industry.gov.au/publications/introducing-mandatory-guardrails-ai-high-risk-settings-proposals-paper",
+      "https://consult.industry.gov.au/ai-mandatory-guardrails",
     ...OFFICIAL_LIKELY,
+    verificationStatus: "verified",
+    confidence: "high",
+    lastVerified: "2026-12-06",
+    verificationNotes:
+      "Official consultation page carries the government's update. The earlier industry.gov.au publication URL now returns HTTP 404.",
   },
 
   // India
@@ -522,6 +535,31 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
 
   // ===== CAIDP Index 2026 additions: binding national AI laws =====
   {
+    id: "uz-ai-amendments-2026",
+    name: "Law No. ZRU-1115 on relations arising from the use of artificial intelligence",
+    jurisdiction: "Uzbekistan",
+    countryIso3: "UZB",
+    type: "law",
+    bindingStatus: "binding",
+    aiSpecific: true,
+    status: "In force",
+    dateAdopted: "2026-01-21",
+    dateInForce: "2026-01-21",
+    regulatorOrBody: "Authorised state body under the Law on Informatization",
+    summary:
+      "Amends the Law on Informatization and the Code of Administrative Liability. Defines artificial intelligence, bars AI-based resources and systems from harming people, forbids relying solely on AI conclusions for legally significant decisions affecting rights, and fines unlawful processing or dissemination of personal data using AI.",
+    frontierAIRelevant: false,
+    sourceName: "Lex.uz - Law of the Republic of Uzbekistan No. ZRU-1115",
+    sourceUrl: "https://lex.uz/ru/docs/8011377",
+    notes: "An amending law, not a standalone AI act.",
+    sourceKind: "official",
+    verificationStatus: "verified",
+    confidence: "high",
+    lastVerified: "2026-12-06",
+    verificationNotes:
+      "Lex.uz text (unofficial Russian translation) shows signature on 2026-01-21, adoption by the Legislative Chamber on 2025-08-12, Senate approval on 2025-11-01, and entry into force on 2026-01-21.",
+  },
+  {
     id: "kz-ai-law-2025",
     name: "Law of the Republic of Kazakhstan On Artificial Intelligence",
     jurisdiction: "Kazakhstan",
@@ -531,7 +569,7 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     aiSpecific: true,
     status: "Adopted; in force",
     dateAdopted: "2025-11-17",
-    dateInForce: "2026-01-14",
+    dateInForce: "2026-01-18",
     regulatorOrBody: "Ministry of AI and Digital Development; AI Development Council",
     summary:
       "Comprehensive horizontal AI statute with high/medium/low risk categories. Prohibits AI for behavioural manipulation, social scoring, and certain biometric classifications; sets transparency, security, and accountability duties for owners, possessors, and users of AI systems.",
@@ -543,9 +581,9 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     sourceKind: "official",
     verificationStatus: "verified",
     confidence: "high",
-    lastVerified: "2026-05-28",
+    lastVerified: "2026-12-06",
     verificationNotes:
-      "Official Adilet legal database record confirms the Law of the Republic of Kazakhstan dated 2025-11-17 No. 230-VIII ZRK, titled 'On Artificial Intelligence', with Article 31 providing entry into force after official publication.",
+      "Adilet confirms Law No. 230-VIII ZRK of 2025-11-17; Article 31 sets entry into force 60 calendar days after first official publication. Entry into force on 2026-01-18 follows the AI ministry's announcement as reported by Xinhua. Adilet shows amendments by Law No. 326-VIII of 2026-06-24 that this summary does not describe.",
   },
   {
     id: "vn-ai-law-2025",
@@ -847,18 +885,21 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     type: "proposed_law",
     bindingStatus: "proposed",
     aiSpecific: true,
-    status: "Introduced in Senate; did not advance; constitutional reform initiative pending",
-    dateAdopted: "2024-02-01",
+    status: "Historical proposal; Senate closed it on 30 April 2024",
+    dateAdopted: "2024-04-02",
     regulatorOrBody: "Senate of Mexico; Chamber of Deputies",
     summary:
-      "Proposed federal AI statute creating a Mexican legal framework for AI. Has not yet passed. A parallel constitutional reform initiative to Article 73(XVII) would grant Congress explicit authority to legislate on AI.",
+      "Initiative for a federal AI statute with a risk-based approach, presented in the Senate on 2 April 2024 and discarded on 30 April 2024 when the Senate closed pending initiatives. It is not law.",
     frontierAIRelevant: false,
     sourceName: "Mexico SIL — AI legislative initiative follow-up",
     sourceUrl:
       "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=4729480&Seguimiento=4740725",
     ...OFFICIAL_PROPOSAL_REVIEWED,
+    verificationStatus: "verified",
+    confidence: "high",
+    lastVerified: "2026-12-06",
     verificationNotes:
-      "Official SIL follow-up page supports a federal AI legislative initiative and summarizes risk-based AI-system regulation proposals. Keep as proposed; source URL may be sensitive to SIL session behavior.",
+      "Official SIL record shows the status Desechado dated 2024-04-30. A separate constitutional-reform initiative mentioned in earlier releases was not re-checked.",
   },
   {
     id: "pl-ai-systems-act-draft",
@@ -1247,16 +1288,19 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     type: "strategy",
     bindingStatus: "non_binding",
     aiSpecific: true,
-    status: "Published; updated 2025",
-    dateAdopted: "2025-06-01",
+    status: "Published",
+    dateAdopted: "2025-04-01",
     regulatorOrBody: "Ministry of Transport, Communications and Information Technology",
     summary:
-      "Governance framework for safe and ethical use of AI systems. Aligned with Oman Vision 2040 and the UNESCO AI Ethics RAM.",
+      "Governance framework for safe and ethical use of AI systems, supporting Oman Vision 2040.",
     frontierAIRelevant: false,
-    sourceName: "Information Technology Authority of Oman - National Artificial Intelligence Policy",
+    sourceName: "MTCIT Oman - General Policy for the Safe and Ethical Use of AI Systems",
     sourceUrl:
-      "https://www.ita.gov.om/itaportal/Data/SiteImgGallery/2024731125545486/National%20Artificial%20Intelligence%20Policy.pdf",
+      "https://mtcit.gov.om/library-3/legislations-policies-8/policies-73/general-policy-for-the-safe-and-ethical-use-of-artificial-intelligence-systems-291",
     ...OFFICIAL_STRATEGY_REVIEWED,
+    lastVerified: "2026-12-06",
+    verificationNotes:
+      "Official MTCIT library page, published 2025-04-01; only the landing page was read. The earlier ita.gov.om PDF link fails TLS certificate validation.",
   },
   {
     id: "pl-ai-development-policy",
@@ -1355,9 +1399,9 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     ...OFFICIAL_NEEDS_CHECK,
     verificationStatus: "verified",
     confidence: "high",
-    lastVerified: "2026-05-27",
     verificationNotes:
       "Official ministry release confirms Ghana launched the National Artificial Intelligence Strategy on 2026-04-24.",
+    lastVerified: "2026-12-06",
   },
   {
     id: "sa-sdaia-ai-strategy",
@@ -1368,14 +1412,17 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     bindingStatus: "non_binding",
     aiSpecific: true,
     status: "In implementation",
-    dateAdopted: "2020-10-21",
+    dateAdopted: "2020-07-17",
     regulatorOrBody: "Saudi Data and AI Authority (SDAIA)",
     summary:
       "National strategy aligning data and AI with Vision 2030. SDAIA reports directly to the Prime Minister and supports the G20 AI Principles.",
     frontierAIRelevant: true,
-    sourceName: "Saudi Data and AI Authority (SDAIA) - strategies",
-    sourceUrl: "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/pages/default.aspx",
+    sourceName: "Saudi Data and AI Authority (SDAIA) - National Strategy for Data & AI",
+    sourceUrl: "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Pages/NationalStrategyForDataAndAI.aspx",
     ...OFFICIAL_STRATEGY_REVIEWED,
+    lastVerified: "2026-12-06",
+    verificationNotes:
+      "Official SDAIA strategy page states royal approval was issued on 2020-07-17. The summary's statements on reporting line and G20 principles are not on that page. Strategy context, not binding AI law.",
   },
   {
     id: "ae-national-ai-strategy-2031",
@@ -1597,8 +1644,9 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     sourceName: "NCAIR / NITDA - Nigeria National AI Strategy",
     sourceUrl: "https://ncair.nitda.gov.ng/wp-content/uploads/2024/08/National-AI-Strategy_01082024-copy.pdf",
     ...OFFICIAL_STRATEGY_REVIEWED,
+    lastVerified: "2026-12-06",
     verificationNotes:
-      "Government AI centre PDF supports Nigeria's 2024 National AI Strategy. Treat as strategy context, not binding regulation.",
+      "Government AI centre PDF is headed National Artificial Intelligence Strategy 2024; the file is dated 2024-08-01. The exact 2024-08-13 date shown here was not confirmed from the document. Treat as strategy context, not binding regulation.",
   },
   {
     id: "mu-national-ai-strategy",

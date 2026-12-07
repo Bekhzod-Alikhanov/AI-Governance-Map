@@ -35,7 +35,7 @@ describe("answer-first Workbench", () => {
     const container = renderWorkbench();
 
     expect(text(container.querySelector("h2"))).toMatch(/answer concrete ai-governance questions/i);
-    expect(container.textContent).toMatch(/release 2026-08-17/i);
+    expect(container.textContent).toMatch(/release 2026-12-06/i);
 
     const featured = container.querySelector('section[aria-label="Featured research questions"]');
     expect(featured).not.toBeNull();

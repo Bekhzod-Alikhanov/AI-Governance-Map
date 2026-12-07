@@ -97,5 +97,38 @@
       "public/data/releases/2026-08-17/schema.json",
       "public/data/releases/2026-08-17/release-package.json"
     ]
+  },
+  {
+    "id": "2026-12-06",
+    "releaseDate": "2026-12-06",
+    "coverageCutoff": "2026-08-17",
+    "statusAsOf": "2026-08-17",
+    "snapshotDate": "2026-08-17",
+    "status": "published",
+    "title": "December 2026 correction release",
+    "summary": "Corrections from re-checking time-boxed official sources. Not a full refresh: coverage and status dates stay at 17 August 2026, and records re-checked on 6 December 2026 carry that date.",
+    "recordsAdded": [
+      "Uzbekistan Law No. ZRU-1115 (AI amendments, in force 21 January 2026).",
+      "Bosnia and Herzegovina ratification of the Council of Europe AI Convention (28 October 2026, after the coverage cutoff)."
+    ],
+    "recordsChanged": [
+      "Australia: Voluntary AI Safety Standard marked no longer in use; mandatory-guardrails proposal marked as not proceeding.",
+      "Mexico: 2024 federal AI initiative marked as closed by the Senate, with its presentation date corrected.",
+      "Kazakhstan entry-into-force date corrected to 18 January 2026.",
+      "South Korea AI Basic Act status, Saudi Arabia and Oman dates, and the Dutch Clearview AI fine amount updated."
+    ],
+    "recordsDowngradedOrRemoved": [],
+    "sourceCorrections": [
+      "Replaced unreachable or generic source links for Australia, Oman, and Saudi Arabia."
+    ],
+    "unresolvedManualReview": [
+      "Costa Rica Bill 23919 and Kenya National AI Strategy sources could not be reached on 6 December 2026.",
+      "Most records were not re-checked in this release."
+    ],
+    "artifacts": [
+      "docs/RELEASE_2026-12.md",
+      "public/data/release-manifest.json",
+      "public/data/releases/2026-12-06/manifest.json"
+    ]
   }
 ]

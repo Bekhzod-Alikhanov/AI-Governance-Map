@@ -6,10 +6,10 @@ import { INTERNATIONAL_PARTICIPATION } from "../data/participation";
 import { INCIDENT_ENFORCEMENT_RECORDS } from "../data/labIntelligence";
 
 describe("dataset snapshot date", () => {
-  it("publishes the exact August release dates and preserves the snapshot alias", () => {
+  it("publishes the correction release on the August snapshot and preserves the snapshot alias", () => {
     expect(RELEASE_METADATA).toEqual({
-      releaseId: "2026-08-17",
-      releaseDate: "2026-08-17",
+      releaseId: "2026-12-06",
+      releaseDate: "2026-12-06",
       coverageCutoff: "2026-08-17",
       statusAsOf: "2026-08-17",
     });

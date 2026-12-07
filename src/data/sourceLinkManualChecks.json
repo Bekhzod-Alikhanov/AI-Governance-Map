@@ -4,57 +4,57 @@
       "recordId": "g7-hiroshima-statement",
       "sourceUrl": "https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
       "status": "manual_ok",
-      "lastChecked": "2026-07-26",
-      "expiresOn": "2026-10-24",
-      "reason": "Opened in a browser: MOFA serves 'G7 Leaders' Statement on the Hiroshima AI Process', dated 30 October 2023, listing the Guiding Principles and Code of Conduct PDFs as attachments. Automated fetches receive HTTP 403."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: MOFA page dated 30 October 2023 lists the statement, Guiding Principles and Code of Conduct. Automated fetches receive HTTP 403."
     },
     {
       "recordId": "cen-cenelec-ai-act-standards",
       "sourceUrl": "https://www.cencenelec.eu/areas-of-work/cen-cenelec-topics/artificial-intelligence/",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official CEN-CENELEC page is browser-accessible but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: page confirms JTC 21, established 1 June 2021, and its harmonised-standards work for the AI Act."
     },
     {
       "recordId": "kr-ai-basic-act",
       "sourceUrl": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&mPid=2&nttSeqNo=1214&sCode=eng",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official MSIT page is browser-accessible but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: MSIT release confirms entry into force on 22 January 2026 with a grace period of at least one year."
     },
     {
       "recordId": "jp-ai-guidelines-business",
       "sourceUrl": "https://www.meti.go.jp/english/press/2024/0419_002.html",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official METI page is browser-accessible but intermittently aborts automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: METI release of 19 April 2024 for AI Guidelines for Business Ver 1.0."
     },
     {
       "recordId": "au-voluntary-standard",
       "sourceUrl": "https://www.industry.gov.au/publications/voluntary-ai-safety-standard",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official Australian government page is browser-accessible but intermittently aborts automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: the page states the standard is no longer in use."
     },
     {
       "recordId": "au-proposed-mandatory-guardrails",
-      "sourceUrl": "https://www.industry.gov.au/publications/introducing-mandatory-guardrails-ai-high-risk-settings-proposals-paper",
+      "sourceUrl": "https://consult.industry.gov.au/ai-mandatory-guardrails",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official Australian government page is browser-accessible but intermittently aborts automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: consultation page states the government will not proceed with the proposal at this time. The page renders only with JavaScript."
     },
     {
       "recordId": "kz-ai-law-2025",
       "sourceUrl": "https://adilet.zan.kz/rus/docs/Z2500000230",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official Adilet legal portal page is browser-accessible but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: Adilet shows Law No. 230-VIII with Article 31 and 2026 amendments. The page renders only with JavaScript."
     },
     {
       "recordId": "cr-bill-23919-responsible-ai",
@@ -68,9 +68,9 @@
       "recordId": "mx-federal-ai-law-proposed",
       "sourceUrl": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=4729480&Seguimiento=4740725",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official SIL page is session-sensitive and rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: SIL record shows the initiative discarded on 30 April 2024."
     },
     {
       "recordId": "ke-national-ai-strategy-2025",
@@ -82,59 +82,59 @@
     },
     {
       "recordId": "om-national-ai-policy-2025",
-      "sourceUrl": "https://www.ita.gov.om/itaportal/Data/SiteImgGallery/2024731125545486/National%20Artificial%20Intelligence%20Policy.pdf",
+      "sourceUrl": "https://mtcit.gov.om/library-3/legislations-policies-8/policies-73/general-policy-for-the-safe-and-ethical-use-of-artificial-intelligence-systems-291",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official Oman government PDF is retained after manual review but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: MTCIT library page for the policy, published 1 April 2025."
     },
     {
       "recordId": "sa-sdaia-ai-strategy",
-      "sourceUrl": "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/pages/default.aspx",
+      "sourceUrl": "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Pages/NationalStrategyForDataAndAI.aspx",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official SDAIA page is browser-accessible but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: SDAIA page states approval of the strategy on 17 July 2020."
     },
     {
       "recordId": "gh-national-ai-strategy-2025",
       "sourceUrl": "https://moc.gov.gh/2026/04/24/ghana-launches-national-ai-strategy-to-drive-digital-transformation-and-economic-growth/",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official Ghana ministry page is browser-accessible but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: ministry release confirms the launch on 24 April 2026. The site loads slowly."
     },
     {
       "recordId": "kr-ai-safety-institute",
       "sourceUrl": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&nttSeqNo=1057&sCode=eng",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official MSIT page is browser-accessible but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: MSIT release on the International Network of AI Safety Institutes."
     },
     {
       "recordId": "kr-pipc-deepseek-status-examination-2025",
       "sourceUrl": "https://www.pipc.go.kr/eng/user/ltn/new/noticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=2819",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official PIPC page is browser-accessible but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: PIPC release on the DeepSeek status examination results."
     },
     {
       "recordId": "nl-ap-clearview-ai-fine-2024",
       "sourceUrl": "https://www.autoriteitpersoonsgegevens.nl/en/documents/decision-fine-clearview-ai",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official Dutch DPA page is browser-accessible but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "Opened in a browser: Dutch DPA page dated 3 September 2024 states the fine."
     },
     {
       "recordId": "ng-national-ai-strategy",
       "sourceUrl": "https://ncair.nitda.gov.ng/wp-content/uploads/2024/08/National-AI-Strategy_01082024-copy.pdf",
       "status": "manual_ok",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-06",
-      "reason": "Official NCAIR/NITDA strategy PDF is indexed and retained after manual review, but rejects or fails automated fetch checks."
+      "lastChecked": "2026-12-06",
+      "expiresOn": "2027-03-06",
+      "reason": "PDF fetched from NCAIR and its text read: National Artificial Intelligence Strategy 2024."
     }
   ]
 }

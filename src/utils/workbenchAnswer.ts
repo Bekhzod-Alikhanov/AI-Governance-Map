@@ -139,7 +139,7 @@ function coeAnswer(question: WorkbenchQuestion): WorkbenchAnswer {
     question,
     evidenceRows,
     "ratification and signature-only rows",
-    `${ratified.length} ratification and ${signed.length} signature-only rows are tracked for the Council of Europe AI Convention.`,
+    `${ratified.length} ${ratified.length === 1 ? "ratification" : "ratifications"} and ${signed.length} signature-only rows are tracked for the Council of Europe AI Convention.`,
     "Signature is not ratification, ratified parties are excluded from the signature-only count, and the convention is not yet in force.",
     `${ratified.length} ratified · ${signed.length} signature-only`,
   );

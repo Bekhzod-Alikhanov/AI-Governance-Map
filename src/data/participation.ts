@@ -83,7 +83,7 @@ const COE_CONVENTION_SIGNATORIES = [
 ];
 
 const COE_CONVENTION_STATUS_NOTE =
-  "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.";
+  "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.";
 
 const UN_MEMBER_ISO3: ReadonlyArray<string> = COUNTRIES.filter(
   (c) => c.iso3 !== EU
@@ -120,8 +120,8 @@ rows.push(
   }),
 );
 
-// Council of Europe Framework Convention on AI — 20 signature-only parties,
-// plus the EU, which signed and later ratified.
+// Council of Europe Framework Convention on AI — 19 signature-only parties,
+// plus the EU and Bosnia and Herzegovina, which signed and later ratified.
 rows.push(
   ...makeRows("coe-ai-convention", COE_CONVENTION_SIGNATORIES, "signed", {
     sourceName: "Council of Europe — Treaty Office, CETS No. 225",
@@ -130,7 +130,7 @@ rows.push(
     sourceKind: "official",
     verificationStatus: "verified",
     confidence: "high",
-    lastVerified: "2026-08-17",
+    lastVerified: "2026-12-06",
     verificationNotes: COE_CONVENTION_STATUS_NOTE,
   }),
   ...makeRows("coe-ai-convention", ["ALB"], "signed", {
@@ -141,7 +141,18 @@ rows.push(
     sourceKind: "official",
     verificationStatus: "verified",
     confidence: "high",
-    lastVerified: "2026-08-17",
+    lastVerified: "2026-12-06",
+    verificationNotes: COE_CONVENTION_STATUS_NOTE,
+  }),
+  ...makeRows("coe-ai-convention", ["BIH"], "ratified", {
+    date: "2026-10-28",
+    sourceName: "Council of Europe — Treaty Office, CETS No. 225",
+    sourceUrl: "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
+    notes: `Bosnia and Herzegovina ratified CETS No. 225 on 28 October 2026. ${COE_CONVENTION_STATUS_NOTE}`,
+    sourceKind: "official",
+    verificationStatus: "verified",
+    confidence: "high",
+    lastVerified: "2026-12-06",
     verificationNotes: COE_CONVENTION_STATUS_NOTE,
   }),
   ...makeRows("coe-ai-convention", [EU], "ratified", {
@@ -152,7 +163,7 @@ rows.push(
     sourceKind: "official",
     verificationStatus: "verified",
     confidence: "high",
-    lastVerified: "2026-08-17",
+    lastVerified: "2026-12-06",
     verificationNotes: COE_CONVENTION_STATUS_NOTE,
   }),
 );

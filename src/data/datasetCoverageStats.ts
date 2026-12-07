@@ -1,10 +1,10 @@
 export const DATASET_COVERAGE_STATS = {
   countries: 192,
   internationalInstruments: 37,
-  nationalRegulations: 75,
+  nationalRegulations: 76,
   frontierLabs: 13,
   dependencyEdges: 99,
-  internationalParticipationRows: 1440,
+  internationalParticipationRows: 1441,
   labRegulatoryExposures: 106,
   governanceObligations: 21,
   implementationMilestones: 24,
@@ -18,5 +18,5 @@ export const DATASET_COVERAGE_STATS = {
   countryIndicatorScores: 349,
   countryReadinessReports: 74,
   publicDataEndpoints: 29,
-  secondPersonReviewQueue: 2188,
+  secondPersonReviewQueue: 2190,
 } as const;

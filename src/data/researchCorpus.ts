@@ -367,12 +367,13 @@ export const INSTITUTION_RECORDS: InstitutionRecord[] = [
     summary:
       "Korean AI safety institute context for frontier-AI safety coordination and technical evaluation capacity.",
     caveat:
-      "The official MSIT source verifies launch and network participation context; it does not by itself create lab-specific legal duties.",
+      "The official MSIT source verifies the announced launch and network participation context; it does not by itself create lab-specific legal duties.",
     sourceName: "MSIT - Korea participates in International Network of AI Safety Institutes",
     sourceUrl: "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&nttSeqNo=1057&sCode=eng",
-    verificationNotes:
-      "Official MSIT release states Korea launched its domestic AI Safety Institute in November 2024 and joined the international network process.",
     ...VERIFIED_OFFICIAL_2026_06_11,
+    lastVerified: "2026-12-06",
+    verificationNotes:
+      "Official MSIT release of November 2024 says Korea planned to launch its AI Safety Institute later that month, reports a director appointed on 2024-11-12, and records participation in the International Network of AI Safety Institutes.",
   },
   {
     id: "sg-ai-verify-foundation",

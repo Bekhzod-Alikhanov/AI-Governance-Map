@@ -16,12 +16,12 @@ const FILL = {
 
 describe("getMapStyle — binding-law mode", () => {
   it("distinguishes international participation from an absence of data", () => {
-    // Uzbekistan has no national AI rule but is covered by UN-membership instruments.
-    const uzb = getCountryMapSummary("UZB");
-    expect(uzb.hasAnyAIRule).toBe(false);
-    expect(uzb.internationalParticipationCount).toBeGreaterThan(0);
+    // Turkmenistan has no national AI rule but is covered by UN-membership instruments.
+    const tkm = getCountryMapSummary("TKM");
+    expect(tkm.hasAnyAIRule).toBe(false);
+    expect(tkm.internationalParticipationCount).toBeGreaterThan(0);
 
-    const style = getMapStyle("UZB", FILTERS, true, "binding-law");
+    const style = getMapStyle("TKM", FILTERS, true, "binding-law");
     expect(style.fill).toBe(FILL.international);
     expect(style.fill).not.toBe(FILL.empty);
   });

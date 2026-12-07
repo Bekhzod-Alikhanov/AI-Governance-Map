@@ -230,7 +230,7 @@ export const COUNTRY_MAP_SUMMARIES: Record<string, Partial<CountryMapSummary>> =
     "sourceConfidence": "medium"
   },
   "BIH": {
-    "internationalParticipationCount": 6,
+    "internationalParticipationCount": 7,
     "hasFrontierAIRelevant": true,
     "obligationSignals": [
       {
@@ -3192,7 +3192,16 @@ export const COUNTRY_MAP_SUMMARIES: Record<string, Partial<CountryMapSummary>> =
     "sourceConfidence": "medium"
   },
   "UZB": {
+    "nationalRuleCount": 1,
+    "nationalRuleNames": [
+      "Law No. ZRU-1115 on relations arising from the use of artificial intelligence"
+    ],
+    "confirmedBindingNationalRuleCount": 1,
+    "bindingRuleNames": [
+      "Law No. ZRU-1115 on relations arising from the use of artificial intelligence"
+    ],
     "internationalParticipationCount": 5,
+    "hasAnyAIRule": true,
     "hasFrontierAIRelevant": true,
     "sourceConfidence": "medium"
   },

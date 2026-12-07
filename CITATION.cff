@@ -5,18 +5,18 @@ type: software
 authors:
   - family-names: "Alikhanov"
     given-names: "Bekhzodkhon (Beck)"
-version: "2026.08.0"
-date-released: "2026-08-17"
+version: "2026.08.1"
+date-released: "2026-12-06"
 repository-code: "https://github.com/Bekhzod-Alikhanov/AI-Governance-Map"
 url: "https://global-ai-governance-map.vercel.app/"
 license: MIT
 preferred-citation:
   type: dataset
-  title: "Global AI Governance Map: 17 August 2026 research release"
+  title: "Global AI Governance Map: 17 August 2026 research release, corrected 6 December 2026"
   authors:
     - family-names: "Alikhanov"
       given-names: "Bekhzodkhon (Beck)"
-  version: "2026.08.0"
-  date-released: "2026-08-17"
+  version: "2026.08.1"
+  date-released: "2026-12-06"
   repository-code: "https://github.com/Bekhzod-Alikhanov/AI-Governance-Map"
   url: "https://global-ai-governance-map.vercel.app/"

@@ -4,12 +4,12 @@
 
 The Global AI Governance Map is an open, source-linked research database and analytical platform for understanding the institutions, laws, standards, enforcement activity and corporate relationships shaping artificial intelligence governance.
 
-It connects **192 countries, 37 international instruments, 75 national AI rules and 13 frontier AI labs** in one navigable evidence base. Researchers can move from a global pattern to the underlying record, compare jurisdictions and organisations, follow governance relationships through time, and export the evidence behind an answer.
+It connects **192 countries, 37 international instruments, 76 national AI rules and 13 frontier AI labs** in one navigable evidence base. Researchers can move from a global pattern to the underlying record, compare jurisdictions and organisations, follow governance relationships through time, and export the evidence behind an answer.
 
 <p>
   <a href="https://global-ai-governance-map.vercel.app"><img alt="Live" src="https://img.shields.io/badge/live-global--ai--governance--map.vercel.app-1E40AF?style=flat-square&logo=vercel" /></a>
-  <img alt="Release" src="https://img.shields.io/badge/release-17_August_2026-B45309?style=flat-square" />
-  <img alt="Sources" src="https://img.shields.io/badge/sourced_records-2%2C337-0F766E?style=flat-square" />
+  <img alt="Release" src="https://img.shields.io/badge/release-6_December_2026-B45309?style=flat-square" />
+  <img alt="Sources" src="https://img.shields.io/badge/sourced_records-2%2C339-0F766E?style=flat-square" />
   <img alt="Tests" src="https://img.shields.io/badge/tests-292_unit%2Fnode_%2B_58_e2e-6E9F18?style=flat-square" />
   <img alt="Codebase" src="https://img.shields.io/badge/code-50%2C957_non--blank_lines-6D28D9?style=flat-square" />
   <img alt="License" src="https://img.shields.io/badge/code-MIT-555?style=flat-square" />
@@ -89,14 +89,14 @@ Countries with no national AI rule are **not** shown as blank. Most are covered 
 
 This is where a governance map earns or loses its credibility.
 
-- **Signature is not ratification.** The Council of Europe convention shows 1 ratification against 20 signature-only rows, and is not yet in force.
+- **Signature is not ratification.** The Council of Europe convention shows 2 ratifications against 19 signature-only rows, and is not yet in force.
 - **EU applicability is not national enactment.** A member state covered by the AI Act is tracked separately from one that has passed its own statute.
 - **Context is not law.** Readiness indices, institutional records and public-sector registries are labelled context and never drive a binding-law summary.
 - **An editorial gap is not an absence.** 159 countries have no institution record; the corpus says so rather than implying none exists.
 
 ### Built to be cited and reused
 
-- **542 stable record URLs**, each with its own title and link preview.
+- **543 stable record URLs**, each with its own title and link preview.
 - **29 static JSON endpoints** under `/data/` — the whole dataset, or any slice, with no API key.
 - **Evidence dossiers and policy briefs** exportable as Markdown or print/PDF for any country, lab or instrument.
 - **Embeddable cards** at `/embed/country/USA` and similar, framed by design.
@@ -114,17 +114,17 @@ This is where a governance map earns or loses its credibility.
 
 ## What's in the dataset
 
-Research release **17 August 2026**; coverage through **17 August 2026**; status as of **17 August 2026**. Per-record verification dates remain visible and test-enforced.
+Correction release **6 December 2026** ([notes](docs/RELEASE_2026-12.md)); coverage through **17 August 2026**; status as of **17 August 2026**. Per-record verification dates remain visible and test-enforced.
 
 | | |
 |---|---:|
 | Countries (UN members + key territories, plus the EU) | 192 |
 | International instruments | 37 |
-| National AI-specific rules | 75 |
+| National AI-specific rules | 76 |
 | Subnational rules | 7 |
 | National EU AI Act implementation records | 2 |
 | Frontier labs, with intelligence profiles | 13 |
-| Participation rows | 1,440 |
+| Participation rows | 1,441 |
 | Lab regulatory exposures | 106 |
 | Structured obligations | 21 |
 | Implementation milestones | 24 |
@@ -132,7 +132,7 @@ Research release **17 August 2026**; coverage through **17 August 2026**; status
 | EU AI Act authority matrix rows | 27 |
 | Institutions · policy processes · standards · public-sector AI | 23 · 10 · 11 · 10 |
 | Dependency edges | 99 |
-| **Records carrying a source URL** | **2,337** |
+| **Records carrying a source URL** | **2,339** |
 
 Coverage spans the EU AI Act, China's CAC measures, South Korea's AI Basic Act, binding statutes in Kazakhstan, Vietnam, Taiwan, Italy and Slovenia, draft bills across Brazil, Türkiye, Mexico and others, the Bletchley → Seoul → Paris summit chain, the ISO/IEC 42001 family, NIST's AI RMF, and landmark litigation including *Bartz v. Anthropic*, *Kadrey v. Meta* and *Garcia v. Character.AI*.
 
@@ -197,7 +197,7 @@ npm install
 npm run dev          # http://localhost:5173
 npm test             # 292 tests (269 Vitest + 23 Node-native)
 npm run test:e2e     # 58 desktop/mobile Playwright tests, including axe
-npm run build        # validates data, generates JSON, sitemap and 542 record pages
+npm run build        # validates data, generates JSON, sitemap and 543 record pages
 ```
 
 Quality gates: `npm run lint`, `npm run typecheck`, `npm run validate:data`, `npm run audit:sources`, `npm run audit:source-links`, `npm run audit:manual-checks`, `npm run check:performance`.

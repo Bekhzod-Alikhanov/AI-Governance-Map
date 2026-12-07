@@ -26,10 +26,10 @@
         "const": "2026.08.0"
       },
       "releaseId": {
-        "const": "2026-08-17"
+        "const": "2026-12-06"
       },
       "releaseDate": {
-        "const": "2026-08-17"
+        "const": "2026-12-06"
       },
       "coverageCutoff": {
         "const": "2026-08-17"
@@ -404,8 +404,8 @@
   },
   "dataset": {
     "schemaVersion": "2026.08.0",
-    "releaseId": "2026-08-17",
-    "releaseDate": "2026-08-17",
+    "releaseId": "2026-12-06",
+    "releaseDate": "2026-12-06",
     "coverageCutoff": "2026-08-17",
     "statusAsOf": "2026-08-17",
     "snapshotDate": "2026-08-17",
@@ -432,8 +432,8 @@
       "publicSectorAIRecords": 10,
       "euAiActAuthorityMatrix": 27,
       "internationalInstruments": 37,
-      "internationalParticipationRows": 1440,
-      "nationalAIRegulations": 75,
+      "internationalParticipationRows": 1441,
+      "nationalAIRegulations": 76,
       "subnationalAIRules": 7,
       "governanceDomains": 14,
       "governanceObligations": 21,
@@ -445,7 +445,7 @@
       "dependencyEdges": 99,
       "outOfScopeItems": 7,
       "sourceNotes": 9,
-      "datasetReleases": 3,
+      "datasetReleases": 4,
       "recordChangeLogEntries": 65
     },
     "data": {
@@ -5935,22 +5935,22 @@
           "status": "administrative fine decision published",
           "proceduralStage": "Dutch data-protection authority decision",
           "affectedActorClass": "Facial-recognition service provider",
-          "outcomeOrRemedy": "Fine decision concerning Clearview AI facial-recognition data collection; exact continuing procedural posture should be checked manually.",
+          "outcomeOrRemedy": "Fine of EUR 30.5 million and orders subject to penalty payments of more than EUR 5 million; any later appeal or enforcement posture was not checked.",
           "officialDocketUrl": "https://www.autoriteitpersoonsgegevens.nl/en/documents/decision-fine-clearview-ai",
           "domains": [
             "biometric-identification",
             "enforcement-litigation"
           ],
           "summary": "Dutch Data Protection Authority decision concerning Clearview AI's facial-recognition data collection.",
-          "caveat": "Official page can reject automated retrieval; keep as medium confidence until manually spot-checked in the next source review.",
+          "caveat": "Data-protection enforcement, not AI law; it should not be used as a frontier-lab legal exposure claim.",
           "sourceName": "Dutch Data Protection Authority - Clearview AI fine decision",
           "sourceUrl": "https://www.autoriteitpersoonsgegevens.nl/en/documents/decision-fine-clearview-ai",
-          "verificationNotes": "Official Dutch DPA URL was identified by the source report but automated access returned a rejection; row remains medium confidence and should not be used as a frontier-lab legal exposure claim.",
           "sourceKind": "official",
-          "verificationStatus": "likely_correct",
-          "confidence": "medium",
-          "lastVerified": "2026-06-11",
-          "reviewStatus": "editorial_checked"
+          "verificationStatus": "verified",
+          "confidence": "high",
+          "lastVerified": "2026-12-06",
+          "reviewStatus": "editorial_checked",
+          "verificationNotes": "Official Dutch DPA decision page dated 2024-09-03 states the fine and the orders subject to a penalty. The underlying decision PDF was not read."
         },
         {
           "id": "kr-pipc-deepseek-status-examination-2025",
@@ -5979,7 +5979,7 @@
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-06-11",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "editorial_checked"
         },
         {
@@ -7591,15 +7591,15 @@
           ],
           "contactUrl": "https://www.msit.go.kr/eng/",
           "summary": "Korean AI safety institute context for frontier-AI safety coordination and technical evaluation capacity.",
-          "caveat": "The official MSIT source verifies launch and network participation context; it does not by itself create lab-specific legal duties.",
+          "caveat": "The official MSIT source verifies the announced launch and network participation context; it does not by itself create lab-specific legal duties.",
           "sourceName": "MSIT - Korea participates in International Network of AI Safety Institutes",
           "sourceUrl": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&nttSeqNo=1057&sCode=eng",
-          "verificationNotes": "Official MSIT release states Korea launched its domestic AI Safety Institute in November 2024 and joined the international network process.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-06-11",
-          "reviewStatus": "editorial_checked"
+          "lastVerified": "2026-12-06",
+          "reviewStatus": "editorial_checked",
+          "verificationNotes": "Official MSIT release of November 2024 says Korea planned to launch its AI Safety Institute later that month, reports a director appointed on 2024-11-12, and records participation in the International Network of AI Safety Institutes."
         },
         {
           "id": "sg-ai-verify-foundation",
@@ -9665,7 +9665,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "powerScore": 4,
           "reviewStatus": "unreviewed"
         },
@@ -9765,15 +9765,15 @@
           "bindingStatus": "binding_on_parties",
           "aiSpecific": true,
           "frontierAIRelevant": true,
-          "summary": "First international legally binding treaty on AI. Requires that the AI lifecycle be compatible with human rights, democracy and the rule of law; mandates risk and impact assessments, remedies, transparency, and a follow-up mechanism. Adopted 17 May 2024; opened for signature 5 September 2024. Treaty Office status reviewed on 2026-08-17: not yet in force, with 20 signatures not followed by ratification and 1 ratification/accession.",
+          "summary": "First international legally binding treaty on AI. Requires that the AI lifecycle be compatible with human rights, democracy and the rule of law; mandates risk and impact assessments, remedies, transparency, and a follow-up mechanism. Adopted 17 May 2024; opened for signature 5 September 2024. Treaty Office status reviewed on 2026-12-06: not yet in force, with 19 signatures not followed by ratification and 2 ratifications/accessions.",
           "sourceName": "Council of Europe — Framework Convention / Treaty Office",
           "sourceUrl": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force. Entry into force requires five ratifications, including at least three Council of Europe member states.",
+          "lastVerified": "2026-12-06",
           "powerScore": 5,
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force. Entry into force requires five ratifications, including at least three Council of Europe member states.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -9792,10 +9792,10 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "notes": "Standardization infrastructure, not a standalone binding law. Harmonized standards may support legal presumption of conformity once published in the Official Journal of the EU.",
           "powerScore": 4,
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11174,7 +11174,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11190,7 +11190,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11206,7 +11206,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11222,7 +11222,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11238,7 +11238,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11254,7 +11254,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11270,7 +11270,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11286,7 +11286,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11302,7 +11302,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11318,7 +11318,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11334,7 +11334,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11350,7 +11350,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11366,7 +11366,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11382,7 +11382,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11398,7 +11398,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11414,7 +11414,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11430,7 +11430,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11446,7 +11446,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11462,7 +11462,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11478,7 +11478,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11494,7 +11494,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11510,7 +11510,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11526,7 +11526,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11542,7 +11542,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11558,7 +11558,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11574,7 +11574,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11590,7 +11590,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11606,7 +11606,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-21",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
           "reviewStatus": "unreviewed"
         },
@@ -11618,12 +11618,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11634,12 +11634,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11650,12 +11650,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11666,12 +11666,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11682,12 +11682,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11698,12 +11698,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11714,12 +11714,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11730,12 +11730,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11746,12 +11746,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11762,12 +11762,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11778,12 +11778,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11794,12 +11794,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11810,12 +11810,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11826,12 +11826,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11842,12 +11842,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11858,12 +11858,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11874,12 +11874,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11890,12 +11890,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11906,12 +11906,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11922,12 +11922,12 @@
           "date": "2024-05-17",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Signed 5 Sep 2024 or later. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11938,12 +11938,28 @@
           "date": "2026-06-15",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "Albania signed CETS No. 225 on 15 June 2026. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "Albania signed CETS No. 225 on 15 June 2026. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
+          "reviewStatus": "unreviewed"
+        },
+        {
+          "id": "coe-ai-convention::BIH::ratified",
+          "instrumentId": "coe-ai-convention",
+          "countryIso3": "BIH",
+          "participationType": "ratified",
+          "date": "2026-10-28",
+          "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
+          "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
+          "notes": "Bosnia and Herzegovina ratified CETS No. 225 on 28 October 2026. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
+          "sourceKind": "official",
+          "verificationStatus": "verified",
+          "confidence": "high",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -11954,12 +11970,12 @@
           "date": "2026-05-15",
           "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
           "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
-          "notes": "EU deposited its instrument of ratification on 15 May 2026. Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "notes": "EU deposited its instrument of ratification on 15 May 2026. Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-08-17",
-          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -14403,7 +14419,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed",
           "archivedUrl": "https://web.archive.org/web/20260725160044/https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
           "archivedAt": "2026-07-25"
@@ -14419,7 +14435,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed",
           "archivedUrl": "https://web.archive.org/web/20260725160044/https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
           "archivedAt": "2026-07-25"
@@ -14435,7 +14451,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed",
           "archivedUrl": "https://web.archive.org/web/20260725160044/https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
           "archivedAt": "2026-07-25"
@@ -14451,7 +14467,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed",
           "archivedUrl": "https://web.archive.org/web/20260725160044/https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
           "archivedAt": "2026-07-25"
@@ -14467,7 +14483,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed",
           "archivedUrl": "https://web.archive.org/web/20260725160044/https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
           "archivedAt": "2026-07-25"
@@ -14483,7 +14499,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed",
           "archivedUrl": "https://web.archive.org/web/20260725160044/https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
           "archivedAt": "2026-07-25"
@@ -14499,7 +14515,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed",
           "archivedUrl": "https://web.archive.org/web/20260725160044/https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
           "archivedAt": "2026-07-25"
@@ -14515,7 +14531,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed",
           "archivedUrl": "https://web.archive.org/web/20260725160044/https://www.mofa.go.jp/ecm/ec/page5e_000076.html",
           "archivedAt": "2026-07-25"
@@ -33243,10 +33259,10 @@
           "type": "law",
           "bindingStatus": "binding",
           "aiSpecific": true,
-          "status": "Adopted; grace period for implementation",
+          "status": "In force; grace period of at least one year",
           "dateAdopted": "2024-12-26",
           "dateInForce": "2026-01-22",
-          "regulatorOrBody": "Ministry of Science and ICT (MSIT); National AI Committee; AI Safety Institute",
+          "regulatorOrBody": "Ministry of Science and ICT (MSIT); Presidential Council on National AI Strategy; AI Safety Institute",
           "summary": "First Korean horizontal AI statute. Covers high-impact AI, transparency duties, domestic representative requirements, and an institutional safety ecosystem. Phased implementation with a grace period.",
           "frontierAIRelevant": true,
           "sourceName": "MSIT — AI Basic Act explanation",
@@ -33254,8 +33270,8 @@
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-05-20",
-          "verificationNotes": "Official MSIT source confirms the Act passed the National Assembly on 2024-12-26 and is scheduled to take effect on 2026-01-22.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Official MSIT release confirms the Act was passed by the National Assembly in December 2024 and came into force with its Enforcement Decree on 2026-01-22, with a grace period of at least one year.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -33449,7 +33465,7 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "lastVerified": "2026-12-06",
           "reviewStatus": "unreviewed"
         },
         {
@@ -33524,17 +33540,18 @@
           "type": "standard",
           "bindingStatus": "voluntary",
           "aiSpecific": true,
-          "status": "Published",
+          "status": "Superseded; no longer in use",
           "dateAdopted": "2024-09-05",
           "regulatorOrBody": "Department of Industry, Science and Resources",
-          "summary": "Ten voluntary guardrails aligned with international AI standards, focused on accountability, risk management, data governance, testing, transparency, and human oversight.",
+          "summary": "Ten voluntary guardrails on accountability, risk management, data governance, testing, transparency, and human oversight. No longer in use: the National AI Centre's Essential AI Practices replaced the standard as the Australian Government's guidance for responsible AI use.",
           "frontierAIRelevant": true,
           "sourceName": "Department of Industry, Science and Resources — Voluntary AI Safety Standard",
           "sourceUrl": "https://www.industry.gov.au/publications/voluntary-ai-safety-standard",
           "sourceKind": "official",
-          "verificationStatus": "likely_correct",
-          "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "verificationStatus": "verified",
+          "confidence": "high",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "The official department page states that this standard is no longer in use and names its replacement.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -33545,17 +33562,18 @@
           "type": "proposed_law",
           "bindingStatus": "proposed",
           "aiSpecific": true,
-          "status": "Proposed",
+          "status": "Historical proposal; government will not proceed at this time",
           "dateAdopted": "2024-09-05",
           "regulatorOrBody": "Department of Industry, Science and Resources",
-          "summary": "Government proposal for mandatory guardrails on the development and deployment of AI in high-risk settings, building on the voluntary AI Safety Standard.",
+          "summary": "2024 proposal for mandatory guardrails on AI in high-risk settings. The Australian Government has said it will not proceed with the proposal at this time; the consultation informed the National AI Plan.",
           "frontierAIRelevant": true,
           "sourceName": "Department of Industry, Science and Resources — Proposed mandatory guardrails",
-          "sourceUrl": "https://www.industry.gov.au/publications/introducing-mandatory-guardrails-ai-high-risk-settings-proposals-paper",
+          "sourceUrl": "https://consult.industry.gov.au/ai-mandatory-guardrails",
           "sourceKind": "official",
-          "verificationStatus": "likely_correct",
-          "confidence": "medium",
-          "lastVerified": "2026-05-20",
+          "verificationStatus": "verified",
+          "confidence": "high",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Official consultation page carries the government's update. The earlier industry.gov.au publication URL now returns HTTP 404.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -33580,6 +33598,30 @@
           "reviewStatus": "unreviewed"
         },
         {
+          "id": "uz-ai-amendments-2026",
+          "name": "Law No. ZRU-1115 on relations arising from the use of artificial intelligence",
+          "jurisdiction": "Uzbekistan",
+          "countryIso3": "UZB",
+          "type": "law",
+          "bindingStatus": "binding",
+          "aiSpecific": true,
+          "status": "In force",
+          "dateAdopted": "2026-01-21",
+          "dateInForce": "2026-01-21",
+          "regulatorOrBody": "Authorised state body under the Law on Informatization",
+          "summary": "Amends the Law on Informatization and the Code of Administrative Liability. Defines artificial intelligence, bars AI-based resources and systems from harming people, forbids relying solely on AI conclusions for legally significant decisions affecting rights, and fines unlawful processing or dissemination of personal data using AI.",
+          "frontierAIRelevant": false,
+          "sourceName": "Lex.uz - Law of the Republic of Uzbekistan No. ZRU-1115",
+          "sourceUrl": "https://lex.uz/ru/docs/8011377",
+          "notes": "An amending law, not a standalone AI act.",
+          "sourceKind": "official",
+          "verificationStatus": "verified",
+          "confidence": "high",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Lex.uz text (unofficial Russian translation) shows signature on 2026-01-21, adoption by the Legislative Chamber on 2025-08-12, Senate approval on 2025-11-01, and entry into force on 2026-01-21.",
+          "reviewStatus": "unreviewed"
+        },
+        {
           "id": "kz-ai-law-2025",
           "name": "Law of the Republic of Kazakhstan On Artificial Intelligence",
           "jurisdiction": "Kazakhstan",
@@ -33589,7 +33631,7 @@
           "aiSpecific": true,
           "status": "Adopted; in force",
           "dateAdopted": "2025-11-17",
-          "dateInForce": "2026-01-14",
+          "dateInForce": "2026-01-18",
           "regulatorOrBody": "Ministry of AI and Digital Development; AI Development Council",
           "summary": "Comprehensive horizontal AI statute with high/medium/low risk categories. Prohibits AI for behavioural manipulation, social scoring, and certain biometric classifications; sets transparency, security, and accountability duties for owners, possessors, and users of AI systems.",
           "frontierAIRelevant": true,
@@ -33599,8 +33641,8 @@
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-05-28",
-          "verificationNotes": "Official Adilet legal database record confirms the Law of the Republic of Kazakhstan dated 2025-11-17 No. 230-VIII ZRK, titled 'On Artificial Intelligence', with Article 31 providing entry into force after official publication.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Adilet confirms Law No. 230-VIII ZRK of 2025-11-17; Article 31 sets entry into force 60 calendar days after first official publication. Entry into force on 2026-01-18 follows the AI ministry's announcement as reported by Xinhua. Adilet shows amendments by Law No. 326-VIII of 2026-06-24 that this summary does not describe.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -33903,18 +33945,18 @@
           "type": "proposed_law",
           "bindingStatus": "proposed",
           "aiSpecific": true,
-          "status": "Introduced in Senate; did not advance; constitutional reform initiative pending",
-          "dateAdopted": "2024-02-01",
+          "status": "Historical proposal; Senate closed it on 30 April 2024",
+          "dateAdopted": "2024-04-02",
           "regulatorOrBody": "Senate of Mexico; Chamber of Deputies",
-          "summary": "Proposed federal AI statute creating a Mexican legal framework for AI. Has not yet passed. A parallel constitutional reform initiative to Article 73(XVII) would grant Congress explicit authority to legislate on AI.",
+          "summary": "Initiative for a federal AI statute with a risk-based approach, presented in the Senate on 2 April 2024 and discarded on 30 April 2024 when the Senate closed pending initiatives. It is not law.",
           "frontierAIRelevant": false,
           "sourceName": "Mexico SIL — AI legislative initiative follow-up",
           "sourceUrl": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=4729480&Seguimiento=4740725",
           "sourceKind": "official",
-          "verificationStatus": "likely_correct",
-          "confidence": "medium",
-          "lastVerified": "2026-05-29",
-          "verificationNotes": "Official SIL follow-up page supports a federal AI legislative initiative and summarizes risk-based AI-system regulation proposals. Keep as proposed; source URL may be sensitive to SIL session behavior.",
+          "verificationStatus": "verified",
+          "confidence": "high",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Official SIL record shows the status Desechado dated 2024-04-30. A separate constitutional-reform initiative mentioned in earlier releases was not re-checked.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -34347,18 +34389,18 @@
           "type": "strategy",
           "bindingStatus": "non_binding",
           "aiSpecific": true,
-          "status": "Published; updated 2025",
-          "dateAdopted": "2025-06-01",
+          "status": "Published",
+          "dateAdopted": "2025-04-01",
           "regulatorOrBody": "Ministry of Transport, Communications and Information Technology",
-          "summary": "Governance framework for safe and ethical use of AI systems. Aligned with Oman Vision 2040 and the UNESCO AI Ethics RAM.",
+          "summary": "Governance framework for safe and ethical use of AI systems, supporting Oman Vision 2040.",
           "frontierAIRelevant": false,
-          "sourceName": "Information Technology Authority of Oman - National Artificial Intelligence Policy",
-          "sourceUrl": "https://www.ita.gov.om/itaportal/Data/SiteImgGallery/2024731125545486/National%20Artificial%20Intelligence%20Policy.pdf",
+          "sourceName": "MTCIT Oman - General Policy for the Safe and Ethical Use of AI Systems",
+          "sourceUrl": "https://mtcit.gov.om/library-3/legislations-policies-8/policies-73/general-policy-for-the-safe-and-ethical-use-of-artificial-intelligence-systems-291",
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-29",
-          "verificationNotes": "Reviewed against the cited official or issuer-controlled source. Treat as national strategy/policy context, not binding AI law.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Official MTCIT library page, published 2025-04-01; only the landing page was read. The earlier ita.gov.om PDF link fails TLS certificate validation.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -34467,7 +34509,7 @@
           "sourceKind": "official",
           "verificationStatus": "verified",
           "confidence": "high",
-          "lastVerified": "2026-05-27",
+          "lastVerified": "2026-12-06",
           "verificationNotes": "Official ministry release confirms Ghana launched the National Artificial Intelligence Strategy on 2026-04-24.",
           "reviewStatus": "unreviewed"
         },
@@ -34480,17 +34522,17 @@
           "bindingStatus": "non_binding",
           "aiSpecific": true,
           "status": "In implementation",
-          "dateAdopted": "2020-10-21",
+          "dateAdopted": "2020-07-17",
           "regulatorOrBody": "Saudi Data and AI Authority (SDAIA)",
           "summary": "National strategy aligning data and AI with Vision 2030. SDAIA reports directly to the Prime Minister and supports the G20 AI Principles.",
           "frontierAIRelevant": true,
-          "sourceName": "Saudi Data and AI Authority (SDAIA) - strategies",
-          "sourceUrl": "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/pages/default.aspx",
+          "sourceName": "Saudi Data and AI Authority (SDAIA) - National Strategy for Data & AI",
+          "sourceUrl": "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Pages/NationalStrategyForDataAndAI.aspx",
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-29",
-          "verificationNotes": "Reviewed against the cited official or issuer-controlled source. Treat as national strategy/policy context, not binding AI law.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Official SDAIA strategy page states royal approval was issued on 2020-07-17. The summary's statements on reporting line and G20 principles are not on that page. Strategy context, not binding AI law.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -34733,8 +34775,8 @@
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
-          "lastVerified": "2026-05-29",
-          "verificationNotes": "Government AI centre PDF supports Nigeria's 2024 National AI Strategy. Treat as strategy context, not binding regulation.",
+          "lastVerified": "2026-12-06",
+          "verificationNotes": "Government AI centre PDF is headed National Artificial Intelligence Strategy 2024; the file is dated 2024-08-01. The exact 2024-08-13 date shown here was not confirmed from the document. Treat as strategy context, not binding regulation.",
           "reviewStatus": "unreviewed"
         },
         {
@@ -35337,10 +35379,10 @@
             "employment-hiring",
             "healthcare"
           ],
-          "summary": "Australia's proposed mandatory guardrails would turn selected high-risk AI safety expectations into mandatory duties.",
-          "caveat": "This remains a proposal in the release and must not be treated as binding law.",
+          "summary": "Australia's 2024 proposal for mandatory guardrails would have turned selected high-risk AI safety expectations into mandatory duties.",
+          "caveat": "The government has said it will not proceed with this proposal at this time. Historical context only; not an active or binding duty.",
           "sourceName": "Department of Industry, Science and Resources - Proposed mandatory guardrails",
-          "sourceUrl": "https://www.industry.gov.au/publications/introducing-mandatory-guardrails-ai-high-risk-settings-proposals-paper",
+          "sourceUrl": "https://consult.industry.gov.au/ai-mandatory-guardrails",
           "sourceKind": "official",
           "verificationStatus": "likely_correct",
           "confidence": "medium",
@@ -51649,7 +51691,7 @@
         {
           "id": "coe-convention-not-in-force",
           "appliesTo": "coe-ai-convention",
-          "note": "Council of Europe Treaty Office status as of 2026-08-17: the Framework Convention on AI was not yet in force, with 20 signatures not followed by ratification and 1 ratification/accession. Entry into force requires five ratifications, including at least three Council of Europe member states."
+          "note": "Council of Europe Treaty Office status checked on 2026-12-06, after the snapshot date: the Framework Convention on AI was not yet in force, with 19 signatures not followed by ratification and 2 ratifications/accessions. Entry into force requires five ratifications, including at least three Council of Europe member states."
         },
         {
           "id": "un-coverage",
@@ -51684,7 +51726,7 @@
         {
           "id": "release-coverage-status",
           "appliesTo": "global",
-          "note": "Release 2026-08-17; coverage through 2026-08-17; status as of 2026-08-17. Treaty and signature status can change quickly. Always verify time-sensitive details against official sources before relying on them."
+          "note": "Correction release 2026-12-06; coverage through 2026-08-17; status as of 2026-08-17. Records re-checked on 2026-12-06 carry that date and may reflect later events. Treaty and signature status can change quickly. Always verify time-sensitive details against official sources before relying on them."
         }
       ],
       "datasetReleases": [
@@ -51785,6 +51827,39 @@
             "public/data/releases/2026-08-17/full-dataset.json",
             "public/data/releases/2026-08-17/schema.json",
             "public/data/releases/2026-08-17/release-package.json"
+          ]
+        },
+        {
+          "id": "2026-12-06",
+          "releaseDate": "2026-12-06",
+          "coverageCutoff": "2026-08-17",
+          "statusAsOf": "2026-08-17",
+          "snapshotDate": "2026-08-17",
+          "status": "published",
+          "title": "December 2026 correction release",
+          "summary": "Corrections from re-checking time-boxed official sources. Not a full refresh: coverage and status dates stay at 17 August 2026, and records re-checked on 6 December 2026 carry that date.",
+          "recordsAdded": [
+            "Uzbekistan Law No. ZRU-1115 (AI amendments, in force 21 January 2026).",
+            "Bosnia and Herzegovina ratification of the Council of Europe AI Convention (28 October 2026, after the coverage cutoff)."
+          ],
+          "recordsChanged": [
+            "Australia: Voluntary AI Safety Standard marked no longer in use; mandatory-guardrails proposal marked as not proceeding.",
+            "Mexico: 2024 federal AI initiative marked as closed by the Senate, with its presentation date corrected.",
+            "Kazakhstan entry-into-force date corrected to 18 January 2026.",
+            "South Korea AI Basic Act status, Saudi Arabia and Oman dates, and the Dutch Clearview AI fine amount updated."
+          ],
+          "recordsDowngradedOrRemoved": [],
+          "sourceCorrections": [
+            "Replaced unreachable or generic source links for Australia, Oman, and Saudi Arabia."
+          ],
+          "unresolvedManualReview": [
+            "Costa Rica Bill 23919 and Kenya National AI Strategy sources could not be reached on 6 December 2026.",
+            "Most records were not re-checked in this release."
+          ],
+          "artifacts": [
+            "docs/RELEASE_2026-12.md",
+            "public/data/release-manifest.json",
+            "public/data/releases/2026-12-06/manifest.json"
           ]
         }
       ],
@@ -52242,11 +52317,11 @@
           }
         },
         {
-          "id": "2026-06-11-institution-kr-ai-safety-institute",
+          "id": "2026-12-06-institution-kr-ai-safety-institute",
           "recordId": "kr-ai-safety-institute",
           "recordKind": "institution",
           "changeType": "added",
-          "date": "2026-06-11",
+          "date": "2026-12-06",
           "summary": "Added institution corpus record for Korea AI Safety Institute.",
           "reviewer": {
             "reviewerRole": "editorial source verification",
@@ -52890,7 +52965,7 @@
       ]
     }
   },
-  "releaseDate": "2026-08-17",
+  "releaseDate": "2026-12-06",
   "coverageCutoff": "2026-08-17",
   "statusAsOf": "2026-08-17",
   "sources": [
@@ -59437,7 +59512,7 @@
       "id": "au-mandatory-guardrails-proposed-risk",
       "name": "au-mandatory-guardrails-proposed-risk",
       "sourceName": "Department of Industry, Science and Resources - Proposed mandatory guardrails",
-      "sourceUrl": "https://www.industry.gov.au/publications/introducing-mandatory-guardrails-ai-high-risk-settings-proposals-paper",
+      "sourceUrl": "https://consult.industry.gov.au/ai-mandatory-guardrails",
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
@@ -60422,7 +60497,7 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-06-11",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official PIPC release states the commission concluded deliberations on DeepSeek status-examination results and issued recommendations for correction and improvement.",
       "reviewStatus": "editorial_checked",
       "reviewNotes": ""
@@ -60448,10 +60523,10 @@
       "sourceName": "Dutch Data Protection Authority - Clearview AI fine decision",
       "sourceUrl": "https://www.autoriteitpersoonsgegevens.nl/en/documents/decision-fine-clearview-ai",
       "sourceKind": "official",
-      "verificationStatus": "likely_correct",
-      "confidence": "medium",
-      "lastVerified": "2026-06-11",
-      "verificationNotes": "Official Dutch DPA URL was identified by the source report but automated access returned a rejection; row remains medium confidence and should not be used as a frontier-lab legal exposure claim.",
+      "verificationStatus": "verified",
+      "confidence": "high",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Official Dutch DPA decision page dated 2024-09-03 states the fine and the orders subject to a penalty. The underlying decision PDF was not read.",
       "reviewStatus": "editorial_checked",
       "reviewNotes": ""
     },
@@ -61108,8 +61183,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-06-11",
-      "verificationNotes": "Official MSIT release states Korea launched its domestic AI Safety Institute in November 2024 and joined the international network process.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Official MSIT release of November 2024 says Korea planned to launch its AI Safety Institute later that month, reports a director appointed on 2024-11-12, and records participation in the International Network of AI Safety Institutes.",
       "reviewStatus": "editorial_checked",
       "reviewNotes": ""
     },
@@ -61332,7 +61407,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -61346,8 +61421,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force. Entry into force requires five ratifications, including at least three Council of Europe member states.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force. Entry into force requires five ratifications, including at least three Council of Europe member states.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -61430,7 +61505,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63810,7 +63885,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63824,7 +63899,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63838,7 +63913,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63852,7 +63927,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63866,7 +63941,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63880,7 +63955,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63894,7 +63969,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63908,7 +63983,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63922,7 +63997,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63936,7 +64011,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63950,7 +64025,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63964,7 +64039,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63978,7 +64053,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -63992,7 +64067,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64006,7 +64081,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64020,7 +64095,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64034,7 +64109,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64048,7 +64123,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64062,7 +64137,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64076,7 +64151,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64090,7 +64165,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64104,7 +64179,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64118,7 +64193,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64132,7 +64207,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64146,7 +64221,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64160,7 +64235,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64174,7 +64249,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64188,7 +64263,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-21",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official CEN-CENELEC page states that JTC 21 was established on 2021-06-01 and develops European AI standards, including harmonized standards supporting the EU AI Act.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -64202,8 +64277,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64216,8 +64291,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64230,8 +64305,22 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
+      "reviewStatus": "unreviewed",
+      "reviewNotes": ""
+    },
+    {
+      "collection": "internationalParticipation",
+      "id": "coe-ai-convention::BIH::ratified",
+      "name": "coe-ai-convention::BIH::ratified",
+      "sourceName": "Council of Europe — Treaty Office, CETS No. 225",
+      "sourceUrl": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225",
+      "sourceKind": "official",
+      "verificationStatus": "verified",
+      "confidence": "high",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64244,8 +64333,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64258,8 +64347,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64272,8 +64361,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64286,8 +64375,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64300,8 +64389,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64314,8 +64403,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64328,8 +64417,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64342,8 +64431,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64356,8 +64445,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64370,8 +64459,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64384,8 +64473,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64398,8 +64487,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64412,8 +64501,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64426,8 +64515,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64440,8 +64529,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64454,8 +64543,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64468,8 +64557,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64482,8 +64571,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -64496,8 +64585,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-08-17",
-      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-08-17: 20 signatures not followed by ratification, 1 ratification/accession, and the Convention was not yet in force.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Council of Europe Treaty Office status reviewed on 2026-12-06, after the 2026-08-17 snapshot: 19 signatures not followed by ratification, 2 ratifications/accessions, and the Convention was not yet in force.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -65602,7 +65691,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -65616,7 +65705,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -65630,7 +65719,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -65644,7 +65733,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -65658,7 +65747,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -65672,7 +65761,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -65686,7 +65775,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -65700,7 +65789,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -84036,12 +84125,12 @@
       "id": "au-proposed-mandatory-guardrails",
       "name": "Proposed mandatory guardrails for AI in high-risk settings",
       "sourceName": "Department of Industry, Science and Resources — Proposed mandatory guardrails",
-      "sourceUrl": "https://www.industry.gov.au/publications/introducing-mandatory-guardrails-ai-high-risk-settings-proposals-paper",
+      "sourceUrl": "https://consult.industry.gov.au/ai-mandatory-guardrails",
       "sourceKind": "official",
-      "verificationStatus": "likely_correct",
-      "confidence": "medium",
-      "lastVerified": "2026-05-20",
-      "verificationNotes": "",
+      "verificationStatus": "verified",
+      "confidence": "high",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Official consultation page carries the government's update. The earlier industry.gov.au publication URL now returns HTTP 404.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -84052,10 +84141,10 @@
       "sourceName": "Department of Industry, Science and Resources — Voluntary AI Safety Standard",
       "sourceUrl": "https://www.industry.gov.au/publications/voluntary-ai-safety-standard",
       "sourceKind": "official",
-      "verificationStatus": "likely_correct",
-      "confidence": "medium",
-      "lastVerified": "2026-05-20",
-      "verificationNotes": "",
+      "verificationStatus": "verified",
+      "confidence": "high",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "The official department page states that this standard is no longer in use and names its replacement.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -84376,7 +84465,7 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-05-27",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "Official ministry release confirms Ghana launched the National Artificial Intelligence Strategy on 2026-04-24.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -84488,7 +84577,7 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-20",
+      "lastVerified": "2026-12-06",
       "verificationNotes": "",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
@@ -84544,8 +84633,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-05-20",
-      "verificationNotes": "Official MSIT source confirms the Act passed the National Assembly on 2024-12-26 and is scheduled to take effect on 2026-01-22.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Official MSIT release confirms the Act was passed by the National Assembly in December 2024 and came into force with its Enforcement Decree on 2026-01-22, with a grace period of at least one year.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -84558,8 +84647,8 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-05-28",
-      "verificationNotes": "Official Adilet legal database record confirms the Law of the Republic of Kazakhstan dated 2025-11-17 No. 230-VIII ZRK, titled 'On Artificial Intelligence', with Article 31 providing entry into force after official publication.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Adilet confirms Law No. 230-VIII ZRK of 2025-11-17; Article 31 sets entry into force 60 calendar days after first official publication. Entry into force on 2026-01-18 follows the AI ministry's announcement as reported by Xinhua. Adilet shows amendments by Law No. 326-VIII of 2026-06-24 that this summary does not describe.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -84598,10 +84687,10 @@
       "sourceName": "Mexico SIL — AI legislative initiative follow-up",
       "sourceUrl": "https://sil.gobernacion.gob.mx/Librerias/pp_ReporteSeguimiento.php?Asunto=4729480&Seguimiento=4740725",
       "sourceKind": "official",
-      "verificationStatus": "likely_correct",
-      "confidence": "medium",
-      "lastVerified": "2026-05-29",
-      "verificationNotes": "Official SIL follow-up page supports a federal AI legislative initiative and summarizes risk-based AI-system regulation proposals. Keep as proposed; source URL may be sensitive to SIL session behavior.",
+      "verificationStatus": "verified",
+      "confidence": "high",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Official SIL record shows the status Desechado dated 2024-04-30. A separate constitutional-reform initiative mentioned in earlier releases was not re-checked.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -84628,8 +84717,8 @@
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-29",
-      "verificationNotes": "Government AI centre PDF supports Nigeria's 2024 National AI Strategy. Treat as strategy context, not binding regulation.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Government AI centre PDF is headed National Artificial Intelligence Strategy 2024; the file is dated 2024-08-01. The exact 2024-08-13 date shown here was not confirmed from the document. Treat as strategy context, not binding regulation.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -84693,13 +84782,13 @@
       "collection": "nationalAIRegulations",
       "id": "om-national-ai-policy-2025",
       "name": "Oman National AI Policy",
-      "sourceName": "Information Technology Authority of Oman - National Artificial Intelligence Policy",
-      "sourceUrl": "https://www.ita.gov.om/itaportal/Data/SiteImgGallery/2024731125545486/National%20Artificial%20Intelligence%20Policy.pdf",
+      "sourceName": "MTCIT Oman - General Policy for the Safe and Ethical Use of AI Systems",
+      "sourceUrl": "https://mtcit.gov.om/library-3/legislations-policies-8/policies-73/general-policy-for-the-safe-and-ethical-use-of-artificial-intelligence-systems-291",
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-29",
-      "verificationNotes": "Reviewed against the cited official or issuer-controlled source. Treat as national strategy/policy context, not binding AI law.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Official MTCIT library page, published 2025-04-01; only the landing page was read. The earlier ita.gov.om PDF link fails TLS certificate validation.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -84777,13 +84866,13 @@
       "collection": "nationalAIRegulations",
       "id": "sa-sdaia-ai-strategy",
       "name": "Saudi Arabia — National Strategy for Data & AI (NSDAI)",
-      "sourceName": "Saudi Data and AI Authority (SDAIA) - strategies",
-      "sourceUrl": "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/pages/default.aspx",
+      "sourceName": "Saudi Data and AI Authority (SDAIA) - National Strategy for Data & AI",
+      "sourceUrl": "https://sdaia.gov.sa/en/SDAIA/SdaiaStrategies/Pages/NationalStrategyForDataAndAI.aspx",
       "sourceKind": "official",
       "verificationStatus": "likely_correct",
       "confidence": "medium",
-      "lastVerified": "2026-05-29",
-      "verificationNotes": "Reviewed against the cited official or issuer-controlled source. Treat as national strategy/policy context, not binding AI law.",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Official SDAIA strategy page states royal approval was issued on 2020-07-17. The summary's statements on reporting line and G20 principles are not on that page. Strategy context, not binding AI law.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -84994,6 +85083,20 @@
       "confidence": "medium",
       "lastVerified": "2026-05-20",
       "verificationNotes": "Congress.gov verifies enactment as Public Law 119-12. Inclusion is narrower than frontier AI governance; treat as a content/deepfake statute.",
+      "reviewStatus": "unreviewed",
+      "reviewNotes": ""
+    },
+    {
+      "collection": "nationalAIRegulations",
+      "id": "uz-ai-amendments-2026",
+      "name": "Law No. ZRU-1115 on relations arising from the use of artificial intelligence",
+      "sourceName": "Lex.uz - Law of the Republic of Uzbekistan No. ZRU-1115",
+      "sourceUrl": "https://lex.uz/ru/docs/8011377",
+      "sourceKind": "official",
+      "verificationStatus": "verified",
+      "confidence": "high",
+      "lastVerified": "2026-12-06",
+      "verificationNotes": "Lex.uz text (unofficial Russian translation) shows signature on 2026-01-21, adoption by the Legislative Chamber on 2025-08-12, Senate approval on 2025-11-01, and entry into force on 2026-01-21.",
       "reviewStatus": "unreviewed",
       "reviewNotes": ""
     },
@@ -86084,11 +86187,11 @@
       }
     },
     {
-      "id": "2026-06-11-institution-kr-ai-safety-institute",
+      "id": "2026-12-06-institution-kr-ai-safety-institute",
       "recordId": "kr-ai-safety-institute",
       "recordKind": "institution",
       "changeType": "added",
-      "date": "2026-06-11",
+      "date": "2026-12-06",
       "summary": "Added institution corpus record for Korea AI Safety Institute.",
       "reviewer": {
         "reviewerRole": "editorial source verification",
@@ -87977,6 +88080,39 @@
         "public/data/releases/2026-08-17/schema.json",
         "public/data/releases/2026-08-17/release-package.json"
       ]
+    },
+    {
+      "id": "2026-12-06",
+      "releaseDate": "2026-12-06",
+      "coverageCutoff": "2026-08-17",
+      "statusAsOf": "2026-08-17",
+      "snapshotDate": "2026-08-17",
+      "status": "published",
+      "title": "December 2026 correction release",
+      "summary": "Corrections from re-checking time-boxed official sources. Not a full refresh: coverage and status dates stay at 17 August 2026, and records re-checked on 6 December 2026 carry that date.",
+      "recordsAdded": [
+        "Uzbekistan Law No. ZRU-1115 (AI amendments, in force 21 January 2026).",
+        "Bosnia and Herzegovina ratification of the Council of Europe AI Convention (28 October 2026, after the coverage cutoff)."
+      ],
+      "recordsChanged": [
+        "Australia: Voluntary AI Safety Standard marked no longer in use; mandatory-guardrails proposal marked as not proceeding.",
+        "Mexico: 2024 federal AI initiative marked as closed by the Senate, with its presentation date corrected.",
+        "Kazakhstan entry-into-force date corrected to 18 January 2026.",
+        "South Korea AI Basic Act status, Saudi Arabia and Oman dates, and the Dutch Clearview AI fine amount updated."
+      ],
+      "recordsDowngradedOrRemoved": [],
+      "sourceCorrections": [
+        "Replaced unreachable or generic source links for Australia, Oman, and Saudi Arabia."
+      ],
+      "unresolvedManualReview": [
+        "Costa Rica Bill 23919 and Kenya National AI Strategy sources could not be reached on 6 December 2026.",
+        "Most records were not re-checked in this release."
+      ],
+      "artifacts": [
+        "docs/RELEASE_2026-12.md",
+        "public/data/release-manifest.json",
+        "public/data/releases/2026-12-06/manifest.json"
+      ]
     }
   ],
   "corpusCoverageReport": {
@@ -88196,7 +88332,9 @@
       "Council of Europe Treaty Office blocks scripted delta-monitor fetches and requires browser/manual review for treaty participation changes.",
       "Council of Europe Treaty Office participation changes require a browser/manual check when automated access is blocked.",
       "Records marked needs_review or unreviewed still require the documented second-person review step.",
-      "Zenodo publication and DOI assignment remain a manual maintainer action; no DOI has been assigned in this repository."
+      "Zenodo publication and DOI assignment remain a manual maintainer action; no DOI has been assigned in this repository.",
+      "Costa Rica Bill 23919 and Kenya National AI Strategy sources could not be reached on 6 December 2026.",
+      "Most records were not re-checked in this release."
     ]
   }
 }

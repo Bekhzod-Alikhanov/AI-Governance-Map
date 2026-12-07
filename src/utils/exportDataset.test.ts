@@ -146,7 +146,7 @@ describe("dataset export helpers", () => {
         (row) => row.collection === "frontierLabs" && row.id === "openai",
       )?.reviewStatus,
     ).toBe("unreviewed");
-    expect(countRecordsAwaitingSecondPersonReview(sources)).toBe(2188);
+    expect(countRecordsAwaitingSecondPersonReview(sources)).toBe(2190);
   });
 
   it("builds citation text with snapshot date and public project URLs", () => {

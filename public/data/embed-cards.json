@@ -59,7 +59,7 @@
       "id": "BIH",
       "title": "Bosnia and Herzegovina",
       "subtitle": "Europe",
-      "summary": "0 national entries; 6 international rows; 1 obligation rows.",
+      "summary": "0 national entries; 7 international rows; 1 obligation rows.",
       "url": "https://global-ai-governance-map.vercel.app/country/BIH",
       "embedUrl": "https://global-ai-governance-map.vercel.app/embed/country/BIH"
     },
@@ -1589,7 +1589,7 @@
       "id": "UZB",
       "title": "Uzbekistan",
       "subtitle": "Central Asia",
-      "summary": "0 national entries; 5 international rows; 0 obligation rows.",
+      "summary": "1 national entries; 5 international rows; 0 obligation rows.",
       "url": "https://global-ai-governance-map.vercel.app/country/UZB",
       "embedUrl": "https://global-ai-governance-map.vercel.app/embed/country/UZB"
     },
@@ -2808,7 +2808,7 @@
       "id": "coe-ai-convention",
       "title": "Council of Europe Framework Convention on AI and Human Rights, Democracy and the Rule of Law",
       "subtitle": "binding_on_parties",
-      "summary": "First international legally binding treaty on AI. Requires that the AI lifecycle be compatible with human rights, democracy and the rule of law; mandates risk and impact assessments, remedies, transparency, and a follow-up mechanism. Adopted 17 May 2024; opened for signature 5 September 2024. Treaty Office status reviewed on 2026-08-17: not yet in force, with 20 signatures not followed by ratification and 1 ratification/accession.",
+      "summary": "First international legally binding treaty on AI. Requires that the AI lifecycle be compatible with human rights, democracy and the rule of law; mandates risk and impact assessments, remedies, transparency, and a follow-up mechanism. Adopted 17 May 2024; opened for signature 5 September 2024. Treaty Office status reviewed on 2026-12-06: not yet in force, with 19 signatures not followed by ratification and 2 ratifications/accessions.",
       "url": "https://global-ai-governance-map.vercel.app/instrument/coe-ai-convention",
       "embedUrl": "https://global-ai-governance-map.vercel.app/embed/instrument/coe-ai-convention"
     },
@@ -3161,7 +3161,7 @@
       "id": "au-mandatory-guardrails-proposed-risk",
       "title": "risk_assessment",
       "subtitle": "proposed / conditional",
-      "summary": "Australia's proposed mandatory guardrails would turn selected high-risk AI safety expectations into mandatory duties.",
+      "summary": "Australia's 2024 proposal for mandatory guardrails would have turned selected high-risk AI safety expectations into mandatory duties.",
       "url": "https://global-ai-governance-map.vercel.app/obligation/au-mandatory-guardrails-proposed-risk",
       "embedUrl": "https://global-ai-governance-map.vercel.app/embed/obligation/au-mandatory-guardrails-proposed-risk"
     },

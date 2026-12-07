@@ -655,18 +655,21 @@ export const INCIDENT_ENFORCEMENT_RECORDS: IncidentEnforcementRecord[] = [
     proceduralStage: "Dutch data-protection authority decision",
     affectedActorClass: "Facial-recognition service provider",
     outcomeOrRemedy:
-      "Fine decision concerning Clearview AI facial-recognition data collection; exact continuing procedural posture should be checked manually.",
+      "Fine of EUR 30.5 million and orders subject to penalty payments of more than EUR 5 million; any later appeal or enforcement posture was not checked.",
     officialDocketUrl: "https://www.autoriteitpersoonsgegevens.nl/en/documents/decision-fine-clearview-ai",
     domains: ["biometric-identification", "enforcement-litigation"],
     summary:
       "Dutch Data Protection Authority decision concerning Clearview AI's facial-recognition data collection.",
     caveat:
-      "Official page can reject automated retrieval; keep as medium confidence until manually spot-checked in the next source review.",
+      "Data-protection enforcement, not AI law; it should not be used as a frontier-lab legal exposure claim.",
     sourceName: "Dutch Data Protection Authority - Clearview AI fine decision",
     sourceUrl: "https://www.autoriteitpersoonsgegevens.nl/en/documents/decision-fine-clearview-ai",
-    verificationNotes:
-      "Official Dutch DPA URL was identified by the source report but automated access returned a rejection; row remains medium confidence and should not be used as a frontier-lab legal exposure claim.",
     ...LIKELY_OFFICIAL_ENFORCEMENT_2026_06_11,
+    verificationStatus: "verified",
+    confidence: "high",
+    lastVerified: "2026-12-06",
+    verificationNotes:
+      "Official Dutch DPA decision page dated 2024-09-03 states the fine and the orders subject to a penalty. The underlying decision PDF was not read.",
   },
   {
     id: "kr-pipc-deepseek-status-examination-2025",
@@ -693,6 +696,7 @@ export const INCIDENT_ENFORCEMENT_RECORDS: IncidentEnforcementRecord[] = [
     verificationNotes:
       "Official PIPC release states the commission concluded deliberations on DeepSeek status-examination results and issued recommendations for correction and improvement.",
     ...OFFICIAL_ENFORCEMENT_2026_06_11,
+    lastVerified: "2026-12-06",
   },
 
   // ===== AI litigation & regulator actions — deep-research import (2026-06-15) =====
