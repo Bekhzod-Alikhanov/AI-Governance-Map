@@ -367,13 +367,13 @@
         "cybersecurity-critical-infrastructure"
       ],
       "summary": "Korean AI safety institute context for frontier-AI safety coordination and technical evaluation capacity.",
-      "caveat": "The official MSIT source verifies launch and network participation context; it does not by itself create lab-specific legal duties.",
+      "caveat": "The official MSIT source verifies the announced launch and network participation context; it does not by itself create lab-specific legal duties.",
       "sourceName": "MSIT - Korea participates in International Network of AI Safety Institutes",
       "sourceUrl": "https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&nttSeqNo=1057&sCode=eng",
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-06-11"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "institution:sg-ai-verify-foundation",
@@ -1325,13 +1325,13 @@
         "enforcement-litigation"
       ],
       "summary": "Dutch Data Protection Authority decision concerning Clearview AI's facial-recognition data collection.",
-      "caveat": "Official page can reject automated retrieval; keep as medium confidence until manually spot-checked in the next source review.",
+      "caveat": "Data-protection enforcement, not AI law; it should not be used as a frontier-lab legal exposure claim.",
       "sourceName": "Dutch Data Protection Authority - Clearview AI fine decision",
       "sourceUrl": "https://www.autoriteitpersoonsgegevens.nl/en/documents/decision-fine-clearview-ai",
       "sourceKind": "official",
-      "verificationStatus": "likely_correct",
-      "confidence": "medium",
-      "lastVerified": "2026-06-11"
+      "verificationStatus": "verified",
+      "confidence": "high",
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "enforcement:kr-pipc-deepseek-status-examination-2025",
@@ -1353,7 +1353,7 @@
       "sourceKind": "official",
       "verificationStatus": "verified",
       "confidence": "high",
-      "lastVerified": "2026-06-11"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "enforcement:ftc-everalbum-facial-recognition-2021",

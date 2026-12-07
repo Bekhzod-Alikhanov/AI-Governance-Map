@@ -1,22 +1,22 @@
 {
-  "releaseId": "2026-08-17",
+  "releaseId": "2026-12-06",
   "algorithm": "sha256",
   "generatedFrom": "deterministic public data build",
   "files": [
     {
       "path": "full-dataset.json",
-      "bytes": 2471519,
-      "sha256": "6d9df2c040ea4d430fe35104c0d7fc49252ba88cb39d05152d92ab74b44661cf"
+      "bytes": 2478461,
+      "sha256": "3dffbe811ef315c0b2dada40e46776fd2add6de06a924e592f5b9e24cc002d26"
     },
     {
       "path": "release-package.json",
-      "bytes": 4243733,
-      "sha256": "8e782dc08643faafc37fda6edd82482fe38219c6d52433b959cf2cd18f421a8a"
+      "bytes": 4255666,
+      "sha256": "7b122bfd46ae0f4a6763c548e0b742a7e724467def7beb03cdac7b416c64908d"
     },
     {
       "path": "schema.json",
       "bytes": 9182,
-      "sha256": "f58e23d215192bf2840655fd7cbf0da1e91e9d7d9f8fe49e773ba0507b8f5cc3"
+      "sha256": "5033ff38368abdb868c822d5b5464c3b73a218af978a66c63e66184d2184c240"
     }
   ]
 }

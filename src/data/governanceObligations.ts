@@ -291,11 +291,11 @@ export const GOVERNANCE_OBLIGATIONS: GovernanceObligation[] = [
     jurisdiction: "Australia",
     domains: ["frontier-gpai", "public-sector", "employment-hiring", "healthcare"],
     summary:
-      "Australia's proposed mandatory guardrails would turn selected high-risk AI safety expectations into mandatory duties.",
-    caveat: "This remains a proposal in the release and must not be treated as binding law.",
+      "Australia's 2024 proposal for mandatory guardrails would have turned selected high-risk AI safety expectations into mandatory duties.",
+    caveat: "The government has said it will not proceed with this proposal at this time. Historical context only; not an active or binding duty.",
     sourceName: "Department of Industry, Science and Resources - Proposed mandatory guardrails",
     sourceUrl:
-      "https://www.industry.gov.au/publications/introducing-mandatory-guardrails-ai-high-risk-settings-proposals-paper",
+      "https://consult.industry.gov.au/ai-mandatory-guardrails",
     ...LIKELY,
   },
   {

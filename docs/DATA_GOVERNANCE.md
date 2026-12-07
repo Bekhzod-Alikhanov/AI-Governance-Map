@@ -6,7 +6,7 @@ For the practical contribution workflow, templates, and pull-request checklist, 
 
 ## Snapshot Discipline
 
-- Current release date, coverage cutoff, and status-as-of date: 17 August 2026.
+- Current correction release: 6 December 2026. Coverage cutoff and status-as-of date remain 17 August 2026; records re-checked later carry their own date.
 - `releaseDate` is when the bundle was published; `coverageCutoff` is the last date intentionally covered by the release; `statusAsOf` is the date to which displayed status claims are scoped.
 - `snapshotDate` is a compatibility alias for `statusAsOf` for the 2026.08 release cycle and should not be used to overwrite record-level dates.
 - Preserve every record's own `lastVerified`. A release must never imply that older sources were checked on the release date.

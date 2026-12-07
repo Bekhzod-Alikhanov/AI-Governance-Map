@@ -11,7 +11,7 @@ export const SOURCE_NOTES: SourceNote[] = [
     id: "coe-convention-not-in-force",
     appliesTo: "coe-ai-convention",
     note:
-      "Council of Europe Treaty Office status as of 2026-08-17: the Framework Convention on AI was not yet in force, with 20 signatures not followed by ratification and 1 ratification/accession. Entry into force requires five ratifications, including at least three Council of Europe member states.",
+      "Council of Europe Treaty Office status checked on 2026-12-06, after the snapshot date: the Framework Convention on AI was not yet in force, with 19 signatures not followed by ratification and 2 ratifications/accessions. Entry into force requires five ratifications, including at least three Council of Europe member states.",
   },
   {
     id: "un-coverage",
@@ -53,6 +53,6 @@ export const SOURCE_NOTES: SourceNote[] = [
     id: "release-coverage-status",
     appliesTo: "global",
     note:
-      "Release 2026-08-17; coverage through 2026-08-17; status as of 2026-08-17. Treaty and signature status can change quickly. Always verify time-sensitive details against official sources before relying on them.",
+      "Correction release 2026-12-06; coverage through 2026-08-17; status as of 2026-08-17. Records re-checked on 2026-12-06 carry that date and may reflect later events. Treaty and signature status can change quickly. Always verify time-sensitive details against official sources before relying on them.",
   },
 ];

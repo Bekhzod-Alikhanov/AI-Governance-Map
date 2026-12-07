@@ -5,7 +5,7 @@ import { INTERNATIONAL_PARTICIPATION } from "./participation";
 import { RELEASE_METADATA } from "./releaseMetadata";
 import { SOURCE_NOTES } from "./sourceNotes";
 
-describe("August release coherence", () => {
+describe("release coherence", () => {
   it("publishes one current Council of Europe status across canonical data, participation, answer, and notes", () => {
     const instrument = INSTRUMENT_BY_ID["coe-ai-convention"];
     const rows = INTERNATIONAL_PARTICIPATION.filter(
@@ -20,28 +20,28 @@ describe("August release coherence", () => {
     const conventionNote = SOURCE_NOTES.find((note) => note.id === "coe-convention-not-in-force");
     const releaseNote = SOURCE_NOTES.find((note) => note.id === "release-coverage-status");
 
-    expect(instrument.lastVerified).toBe(RELEASE_METADATA.statusAsOf);
+    expect(instrument.lastVerified).toBe(RELEASE_METADATA.releaseDate);
     expect(`${instrument.summary} ${instrument.verificationNotes}`).toMatch(
-      /20 signatures not followed by ratification/i,
+      /19 signatures not followed by ratification/i,
     );
-    expect(`${instrument.summary} ${instrument.verificationNotes}`).toMatch(/1 ratification/i);
+    expect(`${instrument.summary} ${instrument.verificationNotes}`).toMatch(/2 ratifications/i);
     expect(`${instrument.summary} ${instrument.verificationNotes}`).toMatch(/not yet in force/i);
 
-    expect(ratified).toHaveLength(1);
-    expect(signatureOnly).toHaveLength(20);
+    expect(ratified).toHaveLength(2);
+    expect(signatureOnly).toHaveLength(19);
     for (const row of rows) {
-      expect(row.lastVerified).toBe(RELEASE_METADATA.statusAsOf);
+      expect(row.lastVerified).toBe(RELEASE_METADATA.releaseDate);
       expect(row.notes).toBeTruthy();
-      expect(row.verificationNotes).toMatch(/reviewed on 2026-08-17/i);
-      expect(row.verificationNotes).toMatch(/20 signatures not followed by ratification/i);
-      expect(row.verificationNotes).toMatch(/1 ratification/i);
+      expect(row.verificationNotes).toMatch(/reviewed on 2026-12-06/i);
+      expect(row.verificationNotes).toMatch(/19 signatures not followed by ratification/i);
+      expect(row.verificationNotes).toMatch(/2 ratifications/i);
     }
 
-    expect(answer.sentence).toContain("1 ratification and 20 signature-only rows");
-    expect(conventionNote?.note).toContain("status as of 2026-08-17");
-    expect(conventionNote?.note).toMatch(/20 signatures not followed by ratification/i);
-    expect(conventionNote?.note).toMatch(/1 ratification/i);
-    expect(releaseNote?.note).toContain("Release 2026-08-17");
+    expect(answer.sentence).toContain("2 ratifications and 19 signature-only rows");
+    expect(conventionNote?.note).toContain("checked on 2026-12-06");
+    expect(conventionNote?.note).toMatch(/19 signatures not followed by ratification/i);
+    expect(conventionNote?.note).toMatch(/2 ratifications/i);
+    expect(releaseNote?.note).toContain("Correction release 2026-12-06");
     expect(releaseNote?.note).toContain("coverage through 2026-08-17");
     expect(releaseNote?.note).toContain("status as of 2026-08-17");
     expect(SOURCE_NOTES.map((note) => note.note).join("\n")).not.toMatch(/May 2026 snapshot/i);

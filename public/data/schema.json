@@ -23,10 +23,10 @@
       "const": "2026.08.0"
     },
     "releaseId": {
-      "const": "2026-08-17"
+      "const": "2026-12-06"
     },
     "releaseDate": {
-      "const": "2026-08-17"
+      "const": "2026-12-06"
     },
     "coverageCutoff": {
       "const": "2026-08-17"
