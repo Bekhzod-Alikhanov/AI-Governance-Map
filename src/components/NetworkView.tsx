@@ -342,7 +342,7 @@ export function NetworkView({
                     fill="#0F172A"
                     style={{ pointerEvents: "none" }}
                   >
-                    {n.label.length > 32 ? n.label.slice(0, 30) + "…" : n.label}
+                    {truncateAtWord(n.label)}
                   </text>
                 )}
               </g>
@@ -392,6 +392,8 @@ export function NetworkView({
                       aria-label={`${node.label}, ${formatNodeKind(node.kind)} node - ${getNodeActionLabel(node.kind)}`}
                     >
                       <span className="min-w-0 truncate font-medium">{node.label}</span>
+                      {/* Keeps label and kind as separate words in the computed visible
+                          text, so the aria-label below contains it (WCAG 2.5.3). */}{" "}
                       <span className={selected ? "shrink-0 text-[10px] text-white/80" : "shrink-0 text-[10px] text-ink-500"}>
                         {formatNodeKind(node.kind)}
                       </span>
@@ -470,11 +472,12 @@ export function NetworkView({
           type="button"
           onClick={() => setShowLegend((open) => !open)}
           className="flex w-full items-center justify-between gap-3 rounded-md border border-canvas-line bg-white px-2.5 py-1.5 text-left text-xs font-semibold text-ink-800 hover:bg-canvas"
-          aria-label={`${showLegend ? "Close" : "Open"} node type and relationship legend`}
+          aria-label={`Node type, ${showLegend ? "close" : "open"} relationship legend`}
           aria-expanded={showLegend}
           aria-controls="network-legend-content"
         >
-          <span>Node type</span>
+          {/* The name starts with the visible words in order (WCAG 2.5.3). */}
+          <span>Node type</span>{" "}
           <span aria-hidden="true">{showLegend ? "Close" : "Open"}</span>
         </button>
 
@@ -522,6 +525,19 @@ export function NetworkView({
       </div>
     </div>
   );
+}
+
+/**
+ * Shortens a node label at a word boundary. Cutting mid-word leaves a visible
+ * fragment ("Sa…") that is not a word of the accessible name, which breaks
+ * WCAG 2.5.3 Label in Name for speech-input users.
+ */
+function truncateAtWord(label: string, max = 32): string {
+  if (label.length <= max) return label;
+  const cut = label.slice(0, max - 2);
+  const lastSpace = cut.lastIndexOf(" ");
+  const head = lastSpace > 0 ? cut.slice(0, lastSpace) : cut;
+  return `${head.replace(/[\s,;:/(-]+$/, "")}…`;
 }
 
 function formatNodeKind(kind: NodeKind): string {

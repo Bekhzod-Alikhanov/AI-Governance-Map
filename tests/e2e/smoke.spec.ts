@@ -141,7 +141,7 @@ test.describe("governance map smoke flows", () => {
     await page.goto("/");
     await page.getByRole("tab", { name: "Network" }).click();
 
-    const openLegend = page.getByRole("button", { name: "Open node type and relationship legend" });
+    const openLegend = page.getByRole("button", { name: "Node type, open relationship legend" });
     await expect(openLegend).toHaveAttribute("aria-expanded", "false");
     await expect(page.locator("#network-legend-content")).toHaveCount(0);
     expect((await openLegend.boundingBox())?.width).toBeLessThanOrEqual(192);
@@ -149,13 +149,13 @@ test.describe("governance map smoke flows", () => {
     await openLegend.click();
     const legend = page.locator("#network-legend-content");
     await expect(legend).toBeVisible();
-    await expect(page.getByRole("button", { name: "Close node type and relationship legend" })).toHaveAttribute(
+    await expect(page.getByRole("button", { name: "Node type, close relationship legend" })).toHaveAttribute(
       "aria-expanded",
       "true",
     );
     expect((await legend.boundingBox())?.width).toBeLessThanOrEqual(384);
 
-    await page.getByRole("button", { name: "Close node type and relationship legend" }).click();
+    await page.getByRole("button", { name: "Node type, close relationship legend" }).click();
     await expect(legend).toHaveCount(0);
   });
 
