@@ -188,7 +188,9 @@ Measured release budgets (`npm run build && npm run check:performance`):
 
 ## Stack
 
-React 19 · TypeScript 6 (strict) · Vite 8 · Tailwind 4 · `react-simple-maps` with an Equal Earth projection · `d3-force`.
+React 19 · TypeScript 7 (strict) · Vite 8 · Tailwind 4 · `d3-geo` with an Equal Earth projection · `d3-force` · Node.js 26 LTS.
+
+Type-checking runs on TypeScript 7. TypeScript 6 stays installed only because `typescript-eslint` does not support TypeScript 7 yet and needs the older compiler API for linting.
 
 Client-only: a static build, no backend, no API keys, no accounts. Data lives in typed TypeScript modules validated at build time, and ships as JSON. Deployment is a push to `main`.
 

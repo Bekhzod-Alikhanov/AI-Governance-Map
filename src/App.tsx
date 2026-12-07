@@ -927,7 +927,7 @@ export default function App() {
               )}
             </svg>
             <span className="hidden sm:inline">{mapChromeHidden ? "Exit maximize" : "Maximize map"}</span>
-            <span className="sm:hidden">{mapChromeHidden ? "Exit" : "Max"}</span>
+            <span className="sm:hidden">{mapChromeHidden ? "Exit" : "Maximize"}</span>
           </button>
         )}
 

@@ -56,7 +56,11 @@ The reducer consolidation itself is still open. It is `[taste]`, not a defect, a
 ### ✅ L3 — An honest staleness treatment — **done**
 `DATA_SNAPSHOT_DATE` is now correct and test-enforced, but nothing tells a reader a record is ageing. Surface per-record age in panels and dossiers, and make CI fail on expired manual-verification overrides — the mechanism that would have caught the CoE lapse.
 
-### ⛔ TypeScript 7 — **evaluated 29 July 2026, blocked on typescript-eslint**
+### ◐ TypeScript 7 — **type-checking moved to TS 7 on 6 December 2026; lint still on TS 6**
+
+`npm run typecheck` (and the typecheck step of `npm run build`) now runs TypeScript 7.0.2, installed under the alias `typescript-7`. `typescript` stays at 6.0.3 because `typescript-eslint@8.74.0`, including its canary, still declares `typescript <6.1.0`, and TypeScript 7 no longer ships the compiler API that it uses. Remove the alias and bump `typescript` once typescript-eslint supports TS 7.
+
+The original evaluation, kept for the record:
 
 The compiler side is ready: `tsc -b --noEmit` under TypeScript 7.0.2 is clean, and a cold typecheck drops from **4.0s to 1.17s — 3.4× faster**. Tests (163) and `npm run build` both pass unchanged.
 
