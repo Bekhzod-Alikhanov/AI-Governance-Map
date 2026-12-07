@@ -5,13 +5,13 @@
   "files": [
     {
       "path": "full-dataset.json",
-      "bytes": 2478360,
-      "sha256": "ee78cd4c7802b0be6474bbdb667bca2d6c09a2a0ab9dd0e85f13b75a6e491637"
+      "bytes": 2478461,
+      "sha256": "3dffbe811ef315c0b2dada40e46776fd2add6de06a924e592f5b9e24cc002d26"
     },
     {
       "path": "release-package.json",
-      "bytes": 4255436,
-      "sha256": "33bf6f06ec444aa7a40f6503c81966ae7260d694e7c6017041da0d4532c91de8"
+      "bytes": 4255666,
+      "sha256": "7b122bfd46ae0f4a6763c548e0b742a7e724467def7beb03cdac7b416c64908d"
     },
     {
       "path": "schema.json",

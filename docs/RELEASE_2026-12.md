@@ -22,7 +22,7 @@ A correction release on the 17 August 2026 snapshot, not a full refresh. Coverag
 
 ## Not resolved
 
-- Costa Rica Bill 23919 and the Kenya National AI Strategy: official sites did not respond. Their manual checks remain expired, so `npm run audit:manual-checks` still fails.
+- Costa Rica Bill 23919 and the Kenya National AI Strategy: official sites did not respond. Both records are now `needs_external_check` with low confidence and keep their May 2026 verification date. Their time-boxed manual exceptions were removed, so nothing will expire to prompt a re-check: re-verify them from the data review report.
 - The AI Act timeline lists milestones on 2 December 2026 and 2 August 2027 that the dataset does not track.
 - Kazakhstan Law No. 326-VIII of 24 June 2026 amended the AI law; the summary does not describe the amendments.
 - Australia's Essential AI Practices has no record of its own.

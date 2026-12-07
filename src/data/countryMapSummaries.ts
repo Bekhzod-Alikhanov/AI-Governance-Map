@@ -2329,7 +2329,7 @@ export const COUNTRY_MAP_SUMMARIES: Record<string, Partial<CountryMapSummary>> =
     "internationalParticipationCount": 6,
     "hasAnyAIRule": true,
     "hasFrontierAIRelevant": true,
-    "sourceConfidence": "medium"
+    "sourceConfidence": "low"
   },
   "CUB": {
     "internationalParticipationCount": 5,
@@ -2723,7 +2723,7 @@ export const COUNTRY_MAP_SUMMARIES: Record<string, Partial<CountryMapSummary>> =
     "internationalParticipationCount": 9,
     "hasAnyAIRule": true,
     "hasFrontierAIRelevant": true,
-    "sourceConfidence": "medium"
+    "sourceConfidence": "low"
   },
   "LSO": {
     "internationalParticipationCount": 6,

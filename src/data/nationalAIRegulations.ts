@@ -833,8 +833,10 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     sourceUrl:
       "https://www.asamblea.go.cr/Centro_de_informacion/Consultas_SIL/Pginas/Detalle%20Proyectos%20de%20Ley.aspx?Numero_Proyecto=23919",
     ...OFFICIAL_PROPOSAL_REVIEWED,
+    verificationStatus: "needs_external_check",
+    confidence: "low",
     verificationNotes:
-      "Official Legislative Assembly project page supports Expediente 23919 as an AI-related bill. Status details may change and should remain proposed until plenary enactment is verified.",
+      "The official source could not be reached on 2026-12-06; the claim was last verified on the date shown.",
   },
   {
     id: "tr-ai-law-draft",
@@ -1236,6 +1238,10 @@ export const NATIONAL_AI_REGULATIONS: NationalAIRegulation[] = [
     sourceName: "Ministry of ICT, Kenya — National AI Strategy",
     sourceUrl: "https://www.ict.go.ke/node/641",
     ...OFFICIAL_STRATEGY_REVIEWED,
+    verificationStatus: "needs_external_check",
+    confidence: "low",
+    verificationNotes:
+      "The official source could not be reached on 2026-12-06; the claim was last verified on the date shown.",
   },
   {
     id: "nl-strategic-action-plan-ai",

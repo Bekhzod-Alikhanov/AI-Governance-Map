@@ -140,12 +140,14 @@ export const DATASET_RELEASES: DatasetRelease[] = [
       "Kazakhstan entry-into-force date corrected to 18 January 2026.",
       "South Korea AI Basic Act status, Saudi Arabia and Oman dates, and the Dutch Clearview AI fine amount updated.",
     ],
-    recordsDowngradedOrRemoved: [],
+    recordsDowngradedOrRemoved: [
+      "Costa Rica Bill 23919 and the Kenya National AI Strategy were downgraded to needs_external_check because their official sources could not be reached.",
+    ],
     sourceCorrections: [
       "Replaced unreachable or generic source links for Australia, Oman, and Saudi Arabia.",
     ],
     unresolvedManualReview: [
-      "Costa Rica Bill 23919 and Kenya National AI Strategy sources could not be reached on 6 December 2026.",
+      "Costa Rica Bill 23919 and Kenya National AI Strategy need a check against their official sources, unreachable on 6 December 2026.",
       "Most records were not re-checked in this release.",
     ],
     artifacts: [
